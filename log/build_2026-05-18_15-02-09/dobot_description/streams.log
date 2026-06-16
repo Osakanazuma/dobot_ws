@@ -1,0 +1,99 @@
+[1.143s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_description
+[1.870s] -- The C compiler identification is GNU 11.4.0
+[1.871s] -- The CXX compiler identification is GNU 11.4.0
+[1.871s] -- Detecting C compiler ABI info
+[1.871s] -- Detecting C compiler ABI info - done
+[1.871s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.871s] -- Detecting C compile features
+[1.871s] -- Detecting C compile features - done
+[1.871s] -- Detecting CXX compiler ABI info
+[1.871s] -- Detecting CXX compiler ABI info - done
+[1.872s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.872s] -- Detecting CXX compile features
+[1.872s] -- Detecting CXX compile features - done
+[1.872s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.872s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.998s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.113s] -- Configuring done (1.0s)
+[2.118s] -- Generating done (0.0s)
+[2.120s] -- Build files have been written to: /home/iwatakazuma/dobot_ws/build/dobot_description
+[2.127s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_description
+[2.130s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_description -- -j12 -l12
+[2.161s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_description -- -j12 -l12
+[2.174s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_description
+[2.182s] -- Install configuration: ""
+[2.182s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/launch
+[2.182s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/launch/display.launch.py
+[2.182s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes
+[2.182s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae
+[2.182s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/suction_cup.dae
+[2.183s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianLink4.dae
+[2.184s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/stl
+[2.184s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/stl/dobot_gripper_extender.stl
+[2.186s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/stl/realsense_gripper.stl
+[2.186s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianLink2.dae
+[2.190s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/jaw_right.dae
+[2.190s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/jaw_left.dae
+[2.192s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianLink4_default.dae
+[2.192s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianGripper.dae
+[2.196s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/moving_gripper.dae
+[2.197s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magician_pen.dae
+[2.198s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/gripper_core.dae
+[2.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianBase.dae
+[2.204s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/jaw_right_extended.dae
+[2.206s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianSuctionCup.dae
+[2.206s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/camera.dae
+[2.245s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/IntelRealSenseD435i.dae
+[2.270s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianLink3.dae
+[2.274s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/magicianLink1.dae
+[2.280s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/dae/jaw_left_extended.dae
+[2.282s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision
+[2.282s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/core
+[2.282s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/core/magicianLink2.dae
+[2.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/core/magicianBase.dae
+[2.289s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/core/magicianLink3.dae
+[2.293s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/core/magicianLink1.dae
+[2.297s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools
+[2.297s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/suction_cup_collision_part2.dae
+[2.297s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/pen_collision_part1.dae
+[2.298s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/pen_collision_part2.dae
+[2.298s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/suction_cup_collision_part1.dae
+[2.299s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/extended_gripper_collision_part2.dae
+[2.299s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/gripper_collision_part1.dae
+[2.301s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/gripper_collision_part2.dae
+[2.301s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/link4_collision.dae
+[2.302s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/end_tools/extended_gripper_collision_part1.dae
+[2.304s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models
+[2.304s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/gripper.urdf
+[2.304s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/pen.urdf
+[2.304s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/sliding_rail_draft.urdf
+[2.304s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/extended_gripper.urdf
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/suction_cup.urdf
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/dobot_with_rail.urdf
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/urdf_models/3DOF.urdf
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/additional_elements
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/meshes/collision/additional_elements/sliding_rail.dae
+[2.305s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/rviz
+[2.306s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/rviz/urdf_full.rviz
+[2.306s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/rviz/urdf.rviz
+[2.306s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/model
+[2.306s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/model/magician_standalone.urdf.xacro
+[2.306s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/model/dobot_common.urdf.xacro
+[2.307s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/model/magician.urdf.xacro
+[2.307s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/model/clean_model_no_macros.urdf
+[2.307s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/ament_index/resource_index/package_run_dependencies/dobot_description
+[2.308s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/ament_index/resource_index/parent_prefix_path/dobot_description
+[2.310s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/environment/ament_prefix_path.sh
+[2.310s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/environment/ament_prefix_path.dsv
+[2.311s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/environment/path.sh
+[2.311s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/environment/path.dsv
+[2.311s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/local_setup.bash
+[2.312s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/local_setup.sh
+[2.312s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/local_setup.zsh
+[2.312s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/local_setup.dsv
+[2.313s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.dsv
+[2.313s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/ament_index/resource_index/packages/dobot_description
+[2.313s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/cmake/dobot_descriptionConfig.cmake
+[2.313s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/cmake/dobot_descriptionConfig-version.cmake
+[2.314s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.xml
+[2.315s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_description

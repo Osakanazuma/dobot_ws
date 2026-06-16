@@ -1,0 +1,38 @@
+[3.046s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup build --build-base /home/iwatakazuma/dobot_ws/build/dobot_bringup/build install --record /home/iwatakazuma/dobot_ws/build/dobot_bringup/install.log --single-version-externally-managed install_data
+[3.722s] running egg_info
+[3.722s] creating ../../../build/dobot_bringup/dobot_bringup.egg-info
+[3.773s] writing ../../../build/dobot_bringup/dobot_bringup.egg-info/PKG-INFO
+[3.773s] writing dependency_links to ../../../build/dobot_bringup/dobot_bringup.egg-info/dependency_links.txt
+[3.773s] writing entry points to ../../../build/dobot_bringup/dobot_bringup.egg-info/entry_points.txt
+[3.773s] writing requirements to ../../../build/dobot_bringup/dobot_bringup.egg-info/requires.txt
+[3.774s] writing top-level names to ../../../build/dobot_bringup/dobot_bringup.egg-info/top_level.txt
+[3.774s] writing manifest file '../../../build/dobot_bringup/dobot_bringup.egg-info/SOURCES.txt'
+[3.832s] reading manifest file '../../../build/dobot_bringup/dobot_bringup.egg-info/SOURCES.txt'
+[3.833s] writing manifest file '../../../build/dobot_bringup/dobot_bringup.egg-info/SOURCES.txt'
+[3.833s] running build
+[3.833s] running build_py
+[3.834s] creating /home/iwatakazuma/dobot_ws/build/dobot_bringup/build
+[3.834s] creating /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib
+[3.834s] creating /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib/dobot_bringup
+[3.834s] copying dobot_bringup/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib/dobot_bringup
+[3.834s] copying dobot_bringup/set_tool_null.py -> /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib/dobot_bringup
+[3.834s] running install
+[3.842s] running install_lib
+[3.871s] creating /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup
+[3.872s] copying /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib/dobot_bringup/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup
+[3.872s] copying /home/iwatakazuma/dobot_ws/build/dobot_bringup/build/lib/dobot_bringup/set_tool_null.py -> /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup
+[3.872s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup/__init__.py to __init__.cpython-310.pyc
+[3.873s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup/set_tool_null.py to set_tool_null.cpython-310.pyc
+[3.874s] running install_data
+[3.874s] creating /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/ament_index
+[3.874s] creating /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/ament_index/resource_index
+[3.874s] creating /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/ament_index/resource_index/packages
+[3.875s] copying resource/dobot_bringup -> /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/ament_index/resource_index/packages
+[3.875s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup
+[3.875s] copying launch/dobot_magician_control_system.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup
+[3.875s] running install_egg_info
+[3.913s] Copying ../../../build/dobot_bringup/dobot_bringup.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages/dobot_bringup-1.0.0-py3.10.egg-info
+[3.914s] running install_scripts
+[4.038s] Installing set_tool_null script to /home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/dobot_bringup
+[4.039s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_bringup/install.log'
+[4.113s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup' returned '0': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup build --build-base /home/iwatakazuma/dobot_ws/build/dobot_bringup/build install --record /home/iwatakazuma/dobot_ws/build/dobot_bringup/install.log --single-version-externally-managed install_data

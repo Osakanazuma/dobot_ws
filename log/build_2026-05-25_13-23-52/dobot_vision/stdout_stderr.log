@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/dobot_vision/dobot_vision.egg-info
+writing ../../build/dobot_vision/dobot_vision.egg-info/PKG-INFO
+writing dependency_links to ../../build/dobot_vision/dobot_vision.egg-info/dependency_links.txt
+writing entry points to ../../build/dobot_vision/dobot_vision.egg-info/entry_points.txt
+writing requirements to ../../build/dobot_vision/dobot_vision.egg-info/requires.txt
+writing top-level names to ../../build/dobot_vision/dobot_vision.egg-info/top_level.txt
+writing manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'
+reading manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'
+writing manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/iwatakazuma/dobot_ws/build/dobot_vision/build
+creating /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib
+creating /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+copying dobot_vision/aruco_detector.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+copying dobot_vision/make_marker.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+copying dobot_vision/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+running install
+running install_lib
+creating /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/aruco_detector.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/make_marker.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/aruco_detector.py to aruco_detector.cpython-310.pyc
+byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/make_marker.py to make_marker.cpython-310.pyc
+byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/iwatakazuma/dobot_ws/install/dobot_vision/share/ament_index
+creating /home/iwatakazuma/dobot_ws/install/dobot_vision/share/ament_index/resource_index
+creating /home/iwatakazuma/dobot_ws/install/dobot_vision/share/ament_index/resource_index/packages
+copying resource/dobot_vision -> /home/iwatakazuma/dobot_ws/install/dobot_vision/share/ament_index/resource_index/packages
+copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_vision/share/dobot_vision
+running install_egg_info
+Copying ../../build/dobot_vision/dobot_vision.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision-0.1.0-py3.10.egg-info
+running install_scripts
+Installing aruco_detector script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+Installing make_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_vision/install.log'

@@ -1,0 +1,31 @@
+[1.330s] Invoking command in '/home/iwatakazuma/dobot_ws/src/dobot_vision': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dobot_vision build --build-base /home/iwatakazuma/dobot_ws/build/dobot_vision/build install --record /home/iwatakazuma/dobot_ws/build/dobot_vision/install.log --single-version-externally-managed install_data
+[1.818s] running egg_info
+[1.850s] writing ../../build/dobot_vision/dobot_vision.egg-info/PKG-INFO
+[1.850s] writing dependency_links to ../../build/dobot_vision/dobot_vision.egg-info/dependency_links.txt
+[1.851s] writing entry points to ../../build/dobot_vision/dobot_vision.egg-info/entry_points.txt
+[1.851s] writing requirements to ../../build/dobot_vision/dobot_vision.egg-info/requires.txt
+[1.851s] writing top-level names to ../../build/dobot_vision/dobot_vision.egg-info/top_level.txt
+[1.884s] reading manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'
+[1.885s] writing manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'
+[1.885s] running build
+[1.885s] running build_py
+[1.886s] copying dobot_vision/pick_marker.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+[1.886s] copying dobot_vision/goto_marker.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision
+[1.886s] running install
+[1.892s] running install_lib
+[1.909s] copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/pick_marker.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+[1.909s] copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/goto_marker.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision
+[1.909s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/pick_marker.py to pick_marker.cpython-310.pyc
+[1.912s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/goto_marker.py to goto_marker.cpython-310.pyc
+[1.913s] running install_data
+[1.913s] running install_egg_info
+[1.930s] removing '/home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision-0.1.0-py3.10.egg-info' (and everything under it)
+[1.930s] Copying ../../build/dobot_vision/dobot_vision.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision-0.1.0-py3.10.egg-info
+[1.931s] running install_scripts
+[2.009s] Installing aruco_detector script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+[2.010s] Installing calibrate script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+[2.010s] Installing goto_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+[2.010s] Installing make_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+[2.010s] Installing pick_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision
+[2.010s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_vision/install.log'
+[2.083s] Invoked command in '/home/iwatakazuma/dobot_ws/src/dobot_vision' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/dobot_vision build --build-base /home/iwatakazuma/dobot_ws/build/dobot_vision/build install --record /home/iwatakazuma/dobot_ws/build/dobot_vision/install.log --single-version-externally-managed install_data

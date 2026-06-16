@@ -1,0 +1,53 @@
+[4.871s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_demos/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_demos build --build-base /home/iwatakazuma/dobot_ws/build/dobot_demos/build install --record /home/iwatakazuma/dobot_ws/build/dobot_demos/install.log --single-version-externally-managed install_data
+[5.623s] running egg_info
+[5.624s] creating ../../../build/dobot_demos/dobot_demos.egg-info
+[5.679s] writing ../../../build/dobot_demos/dobot_demos.egg-info/PKG-INFO
+[5.680s] writing dependency_links to ../../../build/dobot_demos/dobot_demos.egg-info/dependency_links.txt
+[5.680s] writing entry points to ../../../build/dobot_demos/dobot_demos.egg-info/entry_points.txt
+[5.680s] writing requirements to ../../../build/dobot_demos/dobot_demos.egg-info/requires.txt
+[5.680s] writing top-level names to ../../../build/dobot_demos/dobot_demos.egg-info/top_level.txt
+[5.681s] writing manifest file '../../../build/dobot_demos/dobot_demos.egg-info/SOURCES.txt'
+[5.743s] reading manifest file '../../../build/dobot_demos/dobot_demos.egg-info/SOURCES.txt'
+[5.745s] writing manifest file '../../../build/dobot_demos/dobot_demos.egg-info/SOURCES.txt'
+[5.745s] running build
+[5.745s] running build_py
+[5.745s] creating /home/iwatakazuma/dobot_ws/build/dobot_demos/build
+[5.745s] creating /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib
+[5.745s] creating /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.745s] copying dobot_demos/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.746s] copying dobot_demos/pick_and_place.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.746s] copying dobot_demos/suction_cup_client.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.746s] copying dobot_demos/gripper_client.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.746s] copying dobot_demos/homing_client.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.747s] copying dobot_demos/PTP_client.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos
+[5.747s] running install
+[5.756s] running install_lib
+[5.777s] creating /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/pick_and_place.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/suction_cup_client.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/gripper_client.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/homing_client.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.779s] copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/PTP_client.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/__init__.py to __init__.cpython-310.pyc
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/pick_and_place.py to pick_and_place.cpython-310.pyc
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/suction_cup_client.py to suction_cup_client.cpython-310.pyc
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/gripper_client.py to gripper_client.cpython-310.pyc
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/homing_client.py to homing_client.cpython-310.pyc
+[5.781s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/PTP_client.py to PTP_client.cpython-310.pyc
+[5.781s] running install_data
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_demos/share/ament_index
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_demos/share/ament_index/resource_index
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_demos/share/ament_index/resource_index/packages
+[5.782s] copying resource/dobot_demos -> /home/iwatakazuma/dobot_ws/install/dobot_demos/share/ament_index/resource_index/packages
+[5.782s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos
+[5.782s] running install_egg_info
+[5.804s] Copying ../../../build/dobot_demos/dobot_demos.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos-1.0.0-py3.10.egg-info
+[5.805s] running install_scripts
+[5.881s] Installing test_gripper script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos
+[5.881s] Installing test_homing script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos
+[5.881s] Installing test_pick_and_place script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos
+[5.881s] Installing test_point_to_point script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos
+[5.881s] Installing test_suction_cup script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos
+[5.882s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_demos/install.log'
+[6.000s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_demos/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_demos build --build-base /home/iwatakazuma/dobot_ws/build/dobot_demos/build install --record /home/iwatakazuma/dobot_ws/build/dobot_demos/install.log --single-version-externally-managed install_data

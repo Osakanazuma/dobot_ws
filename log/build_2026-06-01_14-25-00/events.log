@@ -1,0 +1,67 @@
+[0.000000] (-) TimerEvent: {}
+[0.000593] (-) JobUnselected: {'identifier': 'dobot_bringup'}
+[0.000652] (-) JobUnselected: {'identifier': 'dobot_control_panel'}
+[0.000689] (-) JobUnselected: {'identifier': 'dobot_demos'}
+[0.000731] (-) JobUnselected: {'identifier': 'dobot_description'}
+[0.000761] (-) JobUnselected: {'identifier': 'dobot_diagnostics'}
+[0.000791] (-) JobUnselected: {'identifier': 'dobot_driver'}
+[0.000829] (-) JobUnselected: {'identifier': 'dobot_end_effector'}
+[0.001382] (-) JobUnselected: {'identifier': 'dobot_homing'}
+[0.001415] (-) JobUnselected: {'identifier': 'dobot_kinematics'}
+[0.001445] (-) JobUnselected: {'identifier': 'dobot_motion'}
+[0.001473] (-) JobUnselected: {'identifier': 'dobot_msgs'}
+[0.001542] (-) JobUnselected: {'identifier': 'dobot_state_updater'}
+[0.001571] (-) JobUnselected: {'identifier': 'dobot_visualization_tools'}
+[0.001605] (dobot_vision) JobQueued: {'identifier': 'dobot_vision', 'dependencies': OrderedDict([('dobot_msgs', '/home/iwatakazuma/dobot_ws/install/dobot_msgs')])}
+[0.001645] (dobot_vision) JobStarted: {'identifier': 'dobot_vision'}
+[0.098739] (-) TimerEvent: {}
+[0.198994] (-) TimerEvent: {}
+[0.299381] (-) TimerEvent: {}
+[0.399665] (-) TimerEvent: {}
+[0.499907] (-) TimerEvent: {}
+[0.600186] (-) TimerEvent: {}
+[0.700564] (-) TimerEvent: {}
+[0.800803] (-) TimerEvent: {}
+[0.901106] (-) TimerEvent: {}
+[1.001477] (-) TimerEvent: {}
+[1.101856] (-) TimerEvent: {}
+[1.202193] (-) TimerEvent: {}
+[1.302627] (-) TimerEvent: {}
+[1.321515] (dobot_vision) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/dobot_vision', 'build', '--build-base', '/home/iwatakazuma/dobot_ws/build/dobot_vision/build', 'install', '--record', '/home/iwatakazuma/dobot_ws/build/dobot_vision/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/iwatakazuma/dobot_ws/src/dobot_vision', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/iwatakazuma', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-152_agent', 'USER': 'iwatakazuma', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"ja","osLocale":"ja-jp","resolvedLanguage":"ja","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/tcf.json","messagesFile":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/f6cfa2ea2403534de03f069bdf160d06451ed282/nls.messages.json","corruptMarkerFile":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/corrupted.info"},"locale":"ja","availableLanguages":{"*":"ja"},"_languagePackId":"5e9195d61bef4de91453e5050bb76d8d.ja","_languagePackSupport":true,"_translationsConfigFile":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/tcf.json","_cacheRoot":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja","_resolvedLanguagePackCoreLocation":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/f6cfa2ea2403534de03f069bdf160d06451ed282","_corruptedFile":"/home/iwatakazuma/.config/Code/clp/5e9195d61bef4de91453e5050bb76d8d.ja/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'wayland', 'CLAUDE_AGENT_SDK_VERSION': '0.3.152', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/iwatakazuma', 'CHROME_DESKTOP': 'code.desktop', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/iwatakazuma/.nvm/versions/node/v22.22.0/bin', 'NVM_INC': '/home/iwatakazuma/.nvm/versions/node/v22.22.0/include/node', 'rvm_stored_umask': '0002', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-c7c9244c-1.12-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'rvm_user_install_flag': '1', 'MANAGERPID': '3077', 'SYSTEMD_EXEC_PID': '3345', 'IM_CONFIG_CHECK_ENV': '1', 'UNZIP': '-O CP932', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '11466', 'NVM_DIR': '/home/iwatakazuma/.nvm', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/iwatakazuma/colcon_ws/install', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'humble', 'LOGNAME': 'iwatakazuma', 'rvm_bin_path': '/home/iwatakazuma/.rvm/bin', 'JOURNAL_STREAM': '8:18426', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'RUBY_VERSION': 'ruby-3.3.3', 'XDG_SESSION_CLASS': 'user', 'IRBRC': '/home/iwatakazuma/.rvm/rubies/ruby-3.3.3/.irbrc', 'USERNAME': 'iwatakazuma', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/usr/bin:/home/iwatakazuma/.local/bin:/home/iwatakazuma/.local/bin:/home/iwatakazuma/.nvm/versions/node/v22.22.0/bin:/opt/ros/humble/bin:/home/iwatakazuma/.rvm/gems/ruby-3.3.3/bin:/home/iwatakazuma/.rvm/gems/ruby-3.3.3@global/bin:/home/iwatakazuma/.rvm/rubies/ruby-3.3.3/bin:/home/iwatakazuma/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/go/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/go/bin:/home/iwatakazuma/.rvm/bin', 'SESSION_MANAGER': 'local/iwatakazuma-dynabook-G83-KV:@/tmp/.ICE-unix/3312,unix/iwatakazuma-dynabook-G83-KV:/tmp/.ICE-unix/3312', 'INVOCATION_ID': '31286cb604554944962811a349102ef9', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'CLAUDE_EFFORT': 'xhigh', 'MY_RUBY_HOME': '/home/iwatakazuma/.rvm/rubies/ruby-3.3.3', 'DISPLAY': ':0', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.2EL6P3', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs:/home/iwatakazuma/colcon_ws/install/my_first_cpp_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'rvm_prefix': '/home/iwatakazuma', 'ELECTRON_RUN_AS_NODE': '1', 'rvm_loaded_flag': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '5f3b2fc8-caef-4c68-a183-c958dcc40aa9', 'GEM_HOME': '/home/iwatakazuma/.rvm/gems/ruby-3.3.3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CLAUDECODE': '1', 'rvm_version': '1.29.12 (latest)', 'GJS_DEBUG_OUTPUT': 'stderr', 'VIRTUAL_ENV': '/usr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/iwatakazuma/dobot_ws/build/dobot_vision', 'GEM_PATH': '/home/iwatakazuma/.rvm/gems/ruby-3.3.3:/home/iwatakazuma/.rvm/gems/ruby-3.3.3@global', 'ZIPINFO': '-O CP932', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/iwatakazuma/.config/Code/CachedData/f6cfa2ea2403534de03f069bdf160d06451ed282', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/iwatakazuma/.vscode/extensions/anthropic.claude-code-2.1.152-linux-x64/resources/native-binary/claude', 'PYTHONPATH': '/home/iwatakazuma/dobot_ws/build/dobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS': '1', 'rvm_path': '/home/iwatakazuma/.rvm', 'CMAKE_PREFIX_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs:/home/iwatakazuma/colcon_ws/install/my_first_cpp_pkg', 'VSCODE_PID': '11466'}, 'shell': False}
+[1.402886] (-) TimerEvent: {}
+[1.503272] (-) TimerEvent: {}
+[1.603536] (-) TimerEvent: {}
+[1.703861] (-) TimerEvent: {}
+[1.796775] (dobot_vision) StdoutLine: {'line': b'running egg_info\n'}
+[1.804003] (-) TimerEvent: {}
+[1.827707] (dobot_vision) StdoutLine: {'line': b'writing ../../build/dobot_vision/dobot_vision.egg-info/PKG-INFO\n'}
+[1.828362] (dobot_vision) StdoutLine: {'line': b'writing dependency_links to ../../build/dobot_vision/dobot_vision.egg-info/dependency_links.txt\n'}
+[1.828504] (dobot_vision) StdoutLine: {'line': b'writing entry points to ../../build/dobot_vision/dobot_vision.egg-info/entry_points.txt\n'}
+[1.828614] (dobot_vision) StdoutLine: {'line': b'writing requirements to ../../build/dobot_vision/dobot_vision.egg-info/requires.txt\n'}
+[1.828715] (dobot_vision) StdoutLine: {'line': b'writing top-level names to ../../build/dobot_vision/dobot_vision.egg-info/top_level.txt\n'}
+[1.872662] (dobot_vision) StdoutLine: {'line': b"reading manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'\n"}
+[1.873952] (dobot_vision) StdoutLine: {'line': b"writing manifest file '../../build/dobot_vision/dobot_vision.egg-info/SOURCES.txt'\n"}
+[1.874229] (dobot_vision) StdoutLine: {'line': b'running build\n'}
+[1.874341] (dobot_vision) StdoutLine: {'line': b'running build_py\n'}
+[1.874565] (dobot_vision) StdoutLine: {'line': b'copying dobot_vision/aruco_detector.py -> /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision\n'}
+[1.874904] (dobot_vision) StdoutLine: {'line': b'running install\n'}
+[1.882673] (dobot_vision) StdoutLine: {'line': b'running install_lib\n'}
+[1.898962] (dobot_vision) StdoutLine: {'line': b'copying /home/iwatakazuma/dobot_ws/build/dobot_vision/build/lib/dobot_vision/aruco_detector.py -> /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision\n'}
+[1.899679] (dobot_vision) StdoutLine: {'line': b'byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision/aruco_detector.py to aruco_detector.cpython-310.pyc\n'}
+[1.901684] (dobot_vision) StdoutLine: {'line': b'running install_data\n'}
+[1.901953] (dobot_vision) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.904096] (-) TimerEvent: {}
+[1.920806] (dobot_vision) StdoutLine: {'line': b"removing '/home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[1.921312] (dobot_vision) StdoutLine: {'line': b'Copying ../../build/dobot_vision/dobot_vision.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/python3.10/site-packages/dobot_vision-0.1.0-py3.10.egg-info\n'}
+[1.921887] (dobot_vision) StdoutLine: {'line': b'running install_scripts\n'}
+[2.004355] (-) TimerEvent: {}
+[2.036687] (dobot_vision) StdoutLine: {'line': b'Installing aruco_detector script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision\n'}
+[2.037393] (dobot_vision) StdoutLine: {'line': b'Installing calibrate script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision\n'}
+[2.037614] (dobot_vision) StdoutLine: {'line': b'Installing goto_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision\n'}
+[2.037782] (dobot_vision) StdoutLine: {'line': b'Installing make_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision\n'}
+[2.038269] (dobot_vision) StdoutLine: {'line': b'Installing pick_marker script to /home/iwatakazuma/dobot_ws/install/dobot_vision/lib/dobot_vision\n'}
+[2.038746] (dobot_vision) StdoutLine: {'line': b"writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_vision/install.log'\n"}
+[2.104540] (-) TimerEvent: {}
+[2.111190] (dobot_vision) CommandEnded: {'returncode': 0}
+[2.128699] (dobot_vision) JobEnded: {'identifier': 'dobot_vision', 'rc': 0}
+[2.129615] (-) EventReactorShutdown: {}

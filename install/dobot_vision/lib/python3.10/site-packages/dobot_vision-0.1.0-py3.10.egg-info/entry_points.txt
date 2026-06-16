@@ -1,0 +1,7 @@
+[console_scripts]
+aruco_detector = dobot_vision.aruco_detector:main
+calibrate = dobot_vision.calibrate:main
+goto_marker = dobot_vision.goto_marker:main
+make_marker = dobot_vision.make_marker:main
+pick_and_place = dobot_vision.pick_and_place:main
+pick_marker = dobot_vision.pick_marker:main

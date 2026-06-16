@@ -1,0 +1,40 @@
+[4.793s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_homing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_homing build --build-base /home/iwatakazuma/dobot_ws/build/dobot_homing/build install --record /home/iwatakazuma/dobot_ws/build/dobot_homing/install.log --single-version-externally-managed install_data
+[5.326s] running egg_info
+[5.327s] creating ../../../build/dobot_homing/dobot_homing.egg-info
+[5.368s] writing ../../../build/dobot_homing/dobot_homing.egg-info/PKG-INFO
+[5.369s] writing dependency_links to ../../../build/dobot_homing/dobot_homing.egg-info/dependency_links.txt
+[5.370s] writing entry points to ../../../build/dobot_homing/dobot_homing.egg-info/entry_points.txt
+[5.370s] writing requirements to ../../../build/dobot_homing/dobot_homing.egg-info/requires.txt
+[5.371s] writing top-level names to ../../../build/dobot_homing/dobot_homing.egg-info/top_level.txt
+[5.371s] writing manifest file '../../../build/dobot_homing/dobot_homing.egg-info/SOURCES.txt'
+[5.407s] reading manifest file '../../../build/dobot_homing/dobot_homing.egg-info/SOURCES.txt'
+[5.408s] writing manifest file '../../../build/dobot_homing/dobot_homing.egg-info/SOURCES.txt'
+[5.408s] running build
+[5.408s] running build_py
+[5.408s] creating /home/iwatakazuma/dobot_ws/build/dobot_homing/build
+[5.409s] creating /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib
+[5.409s] creating /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib/dobot_homing
+[5.409s] copying dobot_homing/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib/dobot_homing
+[5.409s] copying dobot_homing/homing_server.py -> /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib/dobot_homing
+[5.409s] running install
+[5.417s] running install_lib
+[5.434s] creating /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing
+[5.434s] copying /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib/dobot_homing/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing
+[5.435s] copying /home/iwatakazuma/dobot_ws/build/dobot_homing/build/lib/dobot_homing/homing_server.py -> /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing
+[5.435s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing/__init__.py to __init__.cpython-310.pyc
+[5.435s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing/homing_server.py to homing_server.cpython-310.pyc
+[5.436s] running install_data
+[5.436s] creating /home/iwatakazuma/dobot_ws/install/dobot_homing/share/ament_index
+[5.437s] creating /home/iwatakazuma/dobot_ws/install/dobot_homing/share/ament_index/resource_index
+[5.437s] creating /home/iwatakazuma/dobot_ws/install/dobot_homing/share/ament_index/resource_index/packages
+[5.437s] copying resource/dobot_homing -> /home/iwatakazuma/dobot_ws/install/dobot_homing/share/ament_index/resource_index/packages
+[5.437s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing
+[5.437s] copying launch/dobot_homing.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing
+[5.437s] creating /home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/config
+[5.437s] copying config/homing_params.yaml -> /home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/config
+[5.437s] running install_egg_info
+[5.457s] Copying ../../../build/dobot_homing/dobot_homing.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages/dobot_homing-1.0.0-py3.10.egg-info
+[5.457s] running install_scripts
+[5.531s] Installing homing_server script to /home/iwatakazuma/dobot_ws/install/dobot_homing/lib/dobot_homing
+[5.531s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_homing/install.log'
+[5.637s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_homing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_homing build --build-base /home/iwatakazuma/dobot_ws/build/dobot_homing/build install --record /home/iwatakazuma/dobot_ws/build/dobot_homing/install.log --single-version-externally-managed install_data

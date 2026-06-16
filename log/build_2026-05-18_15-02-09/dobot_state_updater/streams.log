@@ -1,0 +1,37 @@
+[4.823s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_state_updater/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_state_updater build --build-base /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build install --record /home/iwatakazuma/dobot_ws/build/dobot_state_updater/install.log --single-version-externally-managed install_data
+[5.577s] running egg_info
+[5.578s] creating ../../../build/dobot_state_updater/dobot_state_updater.egg-info
+[5.636s] writing ../../../build/dobot_state_updater/dobot_state_updater.egg-info/PKG-INFO
+[5.636s] writing dependency_links to ../../../build/dobot_state_updater/dobot_state_updater.egg-info/dependency_links.txt
+[5.636s] writing entry points to ../../../build/dobot_state_updater/dobot_state_updater.egg-info/entry_points.txt
+[5.636s] writing requirements to ../../../build/dobot_state_updater/dobot_state_updater.egg-info/requires.txt
+[5.636s] writing top-level names to ../../../build/dobot_state_updater/dobot_state_updater.egg-info/top_level.txt
+[5.636s] writing manifest file '../../../build/dobot_state_updater/dobot_state_updater.egg-info/SOURCES.txt'
+[5.699s] reading manifest file '../../../build/dobot_state_updater/dobot_state_updater.egg-info/SOURCES.txt'
+[5.699s] writing manifest file '../../../build/dobot_state_updater/dobot_state_updater.egg-info/SOURCES.txt'
+[5.702s] running build
+[5.702s] running build_py
+[5.702s] creating /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build
+[5.702s] creating /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib
+[5.702s] creating /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib/dobot_state_updater
+[5.711s] copying dobot_state_updater/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib/dobot_state_updater
+[5.712s] copying dobot_state_updater/dobot_state_publ.py -> /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib/dobot_state_updater
+[5.712s] running install
+[5.712s] running install_lib
+[5.743s] creating /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater
+[5.743s] copying /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib/dobot_state_updater/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater
+[5.743s] copying /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build/lib/dobot_state_updater/dobot_state_publ.py -> /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater
+[5.744s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater/__init__.py to __init__.cpython-310.pyc
+[5.744s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater/dobot_state_publ.py to dobot_state_publ.cpython-310.pyc
+[5.749s] running install_data
+[5.749s] creating /home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/ament_index
+[5.749s] creating /home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/ament_index/resource_index
+[5.749s] creating /home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/ament_index/resource_index/packages
+[5.749s] copying resource/dobot_state_updater -> /home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/ament_index/resource_index/packages
+[5.749s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater
+[5.749s] running install_egg_info
+[5.779s] Copying ../../../build/dobot_state_updater/dobot_state_updater.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages/dobot_state_updater-1.0.0-py3.10.egg-info
+[5.780s] running install_scripts
+[5.885s] Installing state_publisher script to /home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/dobot_state_updater
+[5.885s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_state_updater/install.log'
+[5.990s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_state_updater/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_state_updater build --build-base /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build install --record /home/iwatakazuma/dobot_ws/build/dobot_state_updater/install.log --single-version-externally-managed install_data

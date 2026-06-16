@@ -1,0 +1,6 @@
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs

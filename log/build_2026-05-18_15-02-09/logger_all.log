@@ -1,0 +1,793 @@
+[0.135s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.135s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f213bf6be50>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f213c0a93c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f213c0a93c0>>, mixin_verb=('build',))
+[0.441s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.441s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.441s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.441s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.442s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/iwatakazuma/dobot_ws'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'ignore'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'ignore_ament_install'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['colcon_pkg']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'colcon_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['colcon_meta']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'colcon_meta'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['ros']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'ros'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['cmake', 'python']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'cmake'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'python'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extensions ['python_setup_py']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2) by extension 'python_setup_py'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extension 'ignore'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extension 'ignore_ament_install'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extensions ['colcon_pkg']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extension 'colcon_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extensions ['ros']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_bringup) by extension 'ros'
+[0.468s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_bringup' with type 'ros.ament_python' and name 'dobot_bringup'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extensions ['ignore', 'ignore_ament_install']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extension 'ignore'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extension 'ignore_ament_install'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extensions ['colcon_pkg']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extension 'colcon_pkg'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extensions ['colcon_meta']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extension 'colcon_meta'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extensions ['ros']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_control_panel) by extension 'ros'
+[0.470s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_control_panel' with type 'ros.ament_python' and name 'dobot_control_panel'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extensions ['ignore', 'ignore_ament_install']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extension 'ignore'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extension 'ignore_ament_install'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extensions ['colcon_pkg']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extension 'colcon_pkg'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extensions ['colcon_meta']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extension 'colcon_meta'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extensions ['ros']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_demos) by extension 'ros'
+[0.471s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_demos' with type 'ros.ament_python' and name 'dobot_demos'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extension 'ignore'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extension 'ignore_ament_install'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extensions ['colcon_pkg']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extension 'colcon_pkg'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extensions ['colcon_meta']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extension 'colcon_meta'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extensions ['ros']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_description) by extension 'ros'
+[0.473s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_description' with type 'ros.ament_cmake' and name 'dobot_description'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extensions ['ignore', 'ignore_ament_install']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extension 'ignore'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extension 'ignore_ament_install'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extensions ['colcon_pkg']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extension 'colcon_pkg'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extensions ['colcon_meta']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extension 'colcon_meta'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extensions ['ros']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_diagnostics) by extension 'ros'
+[0.474s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_diagnostics' with type 'ros.ament_python' and name 'dobot_diagnostics'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extension 'ignore'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extension 'ignore_ament_install'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extensions ['colcon_pkg']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extension 'colcon_pkg'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extensions ['colcon_meta']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extension 'colcon_meta'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extensions ['ros']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_driver) by extension 'ros'
+[0.475s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_driver' with type 'ros.ament_cmake' and name 'dobot_driver'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extensions ['ignore', 'ignore_ament_install']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extension 'ignore'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extension 'ignore_ament_install'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extensions ['colcon_pkg']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extension 'colcon_pkg'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extensions ['colcon_meta']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extension 'colcon_meta'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extensions ['ros']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_end_effector) by extension 'ros'
+[0.477s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_end_effector' with type 'ros.ament_python' and name 'dobot_end_effector'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extensions ['ignore', 'ignore_ament_install']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extension 'ignore'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extension 'ignore_ament_install'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extensions ['colcon_pkg']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extension 'colcon_pkg'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extension 'colcon_meta'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extensions ['ros']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_homing) by extension 'ros'
+[0.478s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_homing' with type 'ros.ament_python' and name 'dobot_homing'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extensions ['ignore', 'ignore_ament_install']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extension 'ignore'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extension 'ignore_ament_install'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extensions ['colcon_pkg']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extension 'colcon_pkg'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extensions ['colcon_meta']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extension 'colcon_meta'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extensions ['ros']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_kinematics) by extension 'ros'
+[0.480s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_kinematics' with type 'ros.ament_python' and name 'dobot_kinematics'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extensions ['ignore', 'ignore_ament_install']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extension 'ignore'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extension 'ignore_ament_install'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extensions ['colcon_pkg']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extension 'colcon_pkg'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extensions ['colcon_meta']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extension 'colcon_meta'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extensions ['ros']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_motion) by extension 'ros'
+[0.481s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_motion' with type 'ros.ament_python' and name 'dobot_motion'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extension 'ignore'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extension 'ignore_ament_install'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extensions ['colcon_pkg']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extension 'colcon_pkg'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extensions ['colcon_meta']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extension 'colcon_meta'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extensions ['ros']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_msgs) by extension 'ros'
+[0.482s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_msgs' with type 'ros.ament_cmake' and name 'dobot_msgs'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extensions ['ignore', 'ignore_ament_install']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extension 'ignore'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extension 'ignore_ament_install'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extensions ['colcon_pkg']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extension 'colcon_pkg'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extensions ['colcon_meta']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extension 'colcon_meta'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extensions ['ros']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_state_updater) by extension 'ros'
+[0.484s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_state_updater' with type 'ros.ament_python' and name 'dobot_state_updater'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extension 'ignore'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extension 'ignore_ament_install'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extensions ['colcon_pkg']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extension 'colcon_pkg'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extensions ['colcon_meta']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extension 'colcon_meta'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extensions ['ros']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/magician_ros2/dobot_visualization_tools) by extension 'ros'
+[0.485s] DEBUG:colcon.colcon_core.package_identification:Package 'src/magician_ros2/dobot_visualization_tools' with type 'ros.ament_python' and name 'dobot_visualization_tools'
+[0.485s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.485s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.485s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.485s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.486s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.512s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.512s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.514s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/iwatakazuma/colcon_ws/install
+[0.515s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 323 installed packages in /opt/ros/humble
+[0.518s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.564s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.565s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_bringup', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_target' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_clean_first' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'cmake_force_configure' from command line to 'False'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'ament_cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.565s] Level 5:colcon.colcon_core.verb:set package 'dobot_control_panel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.565s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_control_panel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_control_panel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_control_panel', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_control_panel', 'symlink_install': False, 'test_result_base': None}
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_target' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.566s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_description', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description', 'symlink_install': False, 'test_result_base': None}
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_target' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.566s] Level 5:colcon.colcon_core.verb:set package 'dobot_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.566s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_driver', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver', 'symlink_install': False, 'test_result_base': None}
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_target' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.567s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_msgs', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_target' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.567s] Level 5:colcon.colcon_core.verb:set package 'dobot_visualization_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.567s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_visualization_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools', 'symlink_install': False, 'test_result_base': None}
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_target' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_clean_cache' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_clean_first' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'cmake_force_configure' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'ament_cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'catkin_cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_demos' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.568s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_demos' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_demos', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_demos', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos', 'symlink_install': False, 'test_result_base': None}
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_target' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_clean_cache' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_clean_first' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'cmake_force_configure' from command line to 'False'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'ament_cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'catkin_cmake_args' from command line to 'None'
+[0.568s] Level 5:colcon.colcon_core.verb:set package 'dobot_diagnostics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.568s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_diagnostics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_diagnostics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics', 'symlink_install': False, 'test_result_base': None}
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_target' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_clean_cache' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_clean_first' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'cmake_force_configure' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'ament_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'catkin_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_end_effector' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.569s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_end_effector' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_end_effector', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_end_effector', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector', 'symlink_install': False, 'test_result_base': None}
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_target' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_clean_cache' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_clean_first' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'cmake_force_configure' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'ament_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'catkin_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'dobot_homing' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.569s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_homing' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_homing', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_homing', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing', 'symlink_install': False, 'test_result_base': None}
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_target' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_clean_cache' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_clean_first' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'cmake_force_configure' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'ament_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'catkin_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_kinematics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.570s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_kinematics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_kinematics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_kinematics', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_kinematics', 'symlink_install': False, 'test_result_base': None}
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_target' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_clean_first' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'cmake_force_configure' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'ament_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'dobot_motion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.570s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_motion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_motion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_motion', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion', 'symlink_install': False, 'test_result_base': None}
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_target' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_clean_cache' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_clean_first' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'cmake_force_configure' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'ament_cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'catkin_cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'dobot_state_updater' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.571s] DEBUG:colcon.colcon_core.verb:Building package 'dobot_state_updater' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/iwatakazuma/dobot_ws/build/dobot_state_updater', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/iwatakazuma/dobot_ws/install/dobot_state_updater', 'merge_install': False, 'path': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater', 'symlink_install': False, 'test_result_base': None}
+[0.571s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.573s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.573s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs' with build type 'ament_cmake'
+[0.573s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs'
+[0.576s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.576s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.576s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.580s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup' with build type 'ament_python'
+[0.580s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_bringup', 'ament_prefix_path')
+[0.580s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/ament_prefix_path.ps1'
+[0.581s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/ament_prefix_path.dsv'
+[0.582s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/ament_prefix_path.sh'
+[0.583s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.583s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.586s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_control_panel' with build type 'ament_python'
+[0.586s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_control_panel', 'ament_prefix_path')
+[0.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/ament_prefix_path.ps1'
+[0.586s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/ament_prefix_path.dsv'
+[0.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/ament_prefix_path.sh'
+[0.587s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.587s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.591s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description' with build type 'ament_cmake'
+[0.591s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description'
+[0.591s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.591s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.594s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver' with build type 'ament_cmake'
+[0.594s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver'
+[0.595s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.595s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.598s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools' with build type 'ament_python'
+[0.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_visualization_tools', 'ament_prefix_path')
+[0.598s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/ament_prefix_path.ps1'
+[0.599s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/ament_prefix_path.dsv'
+[0.599s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/ament_prefix_path.sh'
+[0.600s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.600s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.608s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+[1.241s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup'
+[1.241s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.241s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.725s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_control_panel'
+[1.726s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.726s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.734s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_description
+[1.737s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+[2.451s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools'
+[2.452s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.452s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_description -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_description
+[2.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_description -- -j12 -l12
+[2.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_description -- -j12 -l12
+[2.766s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_description
+[2.903s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_description)
+[2.906s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_description
+[2.910s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description' for CMake module files
+[2.911s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description' for CMake config files
+[2.911s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_description', 'cmake_prefix_path')
+[2.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.ps1'
+[2.913s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.dsv'
+[2.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.sh'
+[2.914s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/bin'
+[2.915s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/lib/pkgconfig/dobot_description.pc'
+[2.915s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/lib/python3.10/site-packages'
+[2.916s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/bin'
+[2.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.ps1'
+[2.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.dsv'
+[2.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.sh'
+[2.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.bash'
+[2.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.zsh'
+[2.923s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_description/share/colcon-core/packages/dobot_description)
+[2.924s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_description)
+[2.924s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description' for CMake module files
+[2.925s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description' for CMake config files
+[2.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_description', 'cmake_prefix_path')
+[2.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.ps1'
+[2.927s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.dsv'
+[2.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/hook/cmake_prefix_path.sh'
+[2.929s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/bin'
+[2.929s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/lib/pkgconfig/dobot_description.pc'
+[2.929s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/lib/python3.10/site-packages'
+[2.930s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_description/bin'
+[2.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.ps1'
+[2.932s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.dsv'
+[2.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.sh'
+[2.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.bash'
+[2.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_description/share/dobot_description/package.zsh'
+[2.935s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_description/share/colcon-core/packages/dobot_description)
+[2.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+[2.939s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+[3.305s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_visualization_tools build --build-base /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build install --record /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/install.log --single-version-externally-managed install_data
+[3.501s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_control_panel': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_control_panel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_control_panel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_control_panel build --build-base /home/iwatakazuma/dobot_ws/build/dobot_control_panel/build install --record /home/iwatakazuma/dobot_ws/build/dobot_control_panel/install.log --single-version-externally-managed install_data
+[3.627s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup build --build-base /home/iwatakazuma/dobot_ws/build/dobot_bringup/build install --record /home/iwatakazuma/dobot_ws/build/dobot_bringup/install.log --single-version-externally-managed install_data
+[3.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+[3.787s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver
+[3.884s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_driver)
+[3.885s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver' for CMake module files
+[3.885s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver
+[3.886s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver' for CMake config files
+[3.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_driver', 'cmake_prefix_path')
+[3.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.ps1'
+[3.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.dsv'
+[3.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.sh'
+[3.889s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/bin'
+[3.889s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/lib/pkgconfig/dobot_driver.pc'
+[3.890s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/lib/python3.10/site-packages'
+[3.890s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/bin'
+[3.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.ps1'
+[3.892s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.dsv'
+[3.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.sh'
+[3.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.bash'
+[3.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.zsh'
+[3.895s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_driver/share/colcon-core/packages/dobot_driver)
+[3.896s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_driver)
+[3.896s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver' for CMake module files
+[3.897s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver' for CMake config files
+[3.897s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_driver', 'cmake_prefix_path')
+[3.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.ps1'
+[3.898s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.dsv'
+[3.899s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/hook/cmake_prefix_path.sh'
+[3.900s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/bin'
+[3.900s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/lib/pkgconfig/dobot_driver.pc'
+[3.901s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/lib/python3.10/site-packages'
+[3.901s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_driver/bin'
+[3.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.ps1'
+[3.903s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.dsv'
+[3.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.sh'
+[3.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.bash'
+[3.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.zsh'
+[3.906s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_driver/share/colcon-core/packages/dobot_driver)
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools' for CMake module files
+[4.291s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools' returned '0': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_visualization_tools build --build-base /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build install --record /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/install.log --single-version-externally-managed install_data
+[4.291s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools' for CMake config files
+[4.292s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib'
+[4.292s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/bin'
+[4.292s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/pkgconfig/dobot_visualization_tools.pc'
+[4.293s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages'
+[4.293s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_visualization_tools', 'pythonpath')
+[4.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/pythonpath.ps1'
+[4.294s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/pythonpath.dsv'
+[4.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/hook/pythonpath.sh'
+[4.296s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/bin'
+[4.296s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_visualization_tools)
+[4.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/package.ps1'
+[4.297s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/package.dsv'
+[4.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/package.sh'
+[4.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/package.bash'
+[4.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/package.zsh'
+[4.300s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/colcon-core/packages/dobot_visualization_tools)
+[4.557s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel' for CMake module files
+[4.558s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel' for CMake config files
+[4.559s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/lib'
+[4.559s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/bin'
+[4.560s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/lib/pkgconfig/dobot_control_panel.pc'
+[4.560s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/lib/python3.10/site-packages'
+[4.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_control_panel', 'pythonpath')
+[4.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/pythonpath.ps1'
+[4.561s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_control_panel' returned '0': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_control_panel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_control_panel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_control_panel build --build-base /home/iwatakazuma/dobot_ws/build/dobot_control_panel/build install --record /home/iwatakazuma/dobot_ws/build/dobot_control_panel/install.log --single-version-externally-managed install_data
+[4.562s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/pythonpath.dsv'
+[4.563s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/hook/pythonpath.sh'
+[4.564s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/bin'
+[4.564s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_control_panel)
+[4.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/package.ps1'
+[4.566s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/package.dsv'
+[4.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/package.sh'
+[4.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/package.bash'
+[4.568s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/dobot_control_panel/package.zsh'
+[4.568s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_control_panel/share/colcon-core/packages/dobot_control_panel)
+[4.693s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup' for CMake module files
+[4.694s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_bringup' returned '0': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_bringup build --build-base /home/iwatakazuma/dobot_ws/build/dobot_bringup/build install --record /home/iwatakazuma/dobot_ws/build/dobot_bringup/install.log --single-version-externally-managed install_data
+[4.695s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup' for CMake config files
+[4.695s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib'
+[4.696s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup/bin'
+[4.696s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/pkgconfig/dobot_bringup.pc'
+[4.696s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup/lib/python3.10/site-packages'
+[4.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_bringup', 'pythonpath')
+[4.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/pythonpath.ps1'
+[4.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/pythonpath.dsv'
+[4.698s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/hook/pythonpath.sh'
+[4.699s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_bringup/bin'
+[4.699s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_bringup)
+[4.700s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/package.ps1'
+[4.701s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/package.dsv'
+[4.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/package.sh'
+[4.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/package.bash'
+[4.703s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/dobot_bringup/package.zsh'
+[4.703s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_bringup/share/colcon-core/packages/dobot_bringup)
+[5.180s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+[5.182s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+[14.936s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+[14.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs
+[15.064s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_msgs)
+[15.064s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs
+[15.065s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs' for CMake module files
+[15.066s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs' for CMake config files
+[15.067s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs', 'cmake_prefix_path')
+[15.067s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.ps1'
+[15.068s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.dsv'
+[15.068s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.sh'
+[15.069s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib'
+[15.069s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs', 'ld_library_path_lib')
+[15.069s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.ps1'
+[15.070s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.dsv'
+[15.070s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.sh'
+[15.070s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/bin'
+[15.070s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/pkgconfig/dobot_msgs.pc'
+[15.071s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/python3.10/site-packages'
+[15.071s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/bin'
+[15.071s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.ps1'
+[15.072s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.dsv'
+[15.072s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.sh'
+[15.073s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.bash'
+[15.073s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.zsh'
+[15.073s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/colcon-core/packages/dobot_msgs)
+[15.074s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_msgs)
+[15.074s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs' for CMake module files
+[15.075s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs' for CMake config files
+[15.075s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs', 'cmake_prefix_path')
+[15.075s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.ps1'
+[15.076s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.dsv'
+[15.076s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/cmake_prefix_path.sh'
+[15.077s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib'
+[15.077s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_msgs', 'ld_library_path_lib')
+[15.077s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.ps1'
+[15.077s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.dsv'
+[15.078s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/hook/ld_library_path_lib.sh'
+[15.078s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/bin'
+[15.078s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/pkgconfig/dobot_msgs.pc'
+[15.078s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/python3.10/site-packages'
+[15.079s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_msgs/bin'
+[15.079s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.ps1'
+[15.080s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.dsv'
+[15.080s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.sh'
+[15.081s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.bash'
+[15.081s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.zsh'
+[15.081s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_msgs/share/colcon-core/packages/dobot_msgs)
+[15.082s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos' with build type 'ament_python'
+[15.082s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_demos', 'ament_prefix_path')
+[15.083s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/ament_prefix_path.ps1'
+[15.083s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/ament_prefix_path.dsv'
+[15.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/ament_prefix_path.sh'
+[15.084s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.084s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.087s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics' with build type 'ament_python'
+[15.087s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_diagnostics', 'ament_prefix_path')
+[15.088s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/ament_prefix_path.ps1'
+[15.088s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/ament_prefix_path.dsv'
+[15.089s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/ament_prefix_path.sh'
+[15.089s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.089s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.092s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector' with build type 'ament_python'
+[15.093s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_end_effector', 'ament_prefix_path')
+[15.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/ament_prefix_path.ps1'
+[15.093s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/ament_prefix_path.dsv'
+[15.094s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/ament_prefix_path.sh'
+[15.095s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.095s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.098s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing' with build type 'ament_python'
+[15.098s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_homing', 'ament_prefix_path')
+[15.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/ament_prefix_path.ps1'
+[15.099s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/ament_prefix_path.dsv'
+[15.099s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/ament_prefix_path.sh'
+[15.100s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.100s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.103s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_kinematics' with build type 'ament_python'
+[15.103s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_kinematics', 'ament_prefix_path')
+[15.103s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/ament_prefix_path.ps1'
+[15.104s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/ament_prefix_path.dsv'
+[15.104s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/ament_prefix_path.sh'
+[15.105s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.105s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.108s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion' with build type 'ament_python'
+[15.108s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_motion', 'ament_prefix_path')
+[15.108s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/ament_prefix_path.ps1'
+[15.109s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/ament_prefix_path.dsv'
+[15.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/ament_prefix_path.sh'
+[15.109s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.109s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.113s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater' with build type 'ament_python'
+[15.114s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_state_updater', 'ament_prefix_path')
+[15.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/ament_prefix_path.ps1'
+[15.115s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/ament_prefix_path.dsv'
+[15.116s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/ament_prefix_path.sh'
+[15.116s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.117s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.674s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos'
+[15.674s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.674s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.146s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics'
+[16.146s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.146s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.722s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector'
+[16.723s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.723s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.208s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing'
+[17.208s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.208s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.712s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_kinematics'
+[17.712s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.712s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.245s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion'
+[18.246s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.246s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.769s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater'
+[18.769s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.769s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_end_effector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_end_effector build --build-base /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build install --record /home/iwatakazuma/dobot_ws/build/dobot_end_effector/install.log --single-version-externally-managed install_data
+[19.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_homing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_homing build --build-base /home/iwatakazuma/dobot_ws/build/dobot_homing/build install --record /home/iwatakazuma/dobot_ws/build/dobot_homing/install.log --single-version-externally-managed install_data
+[19.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_state_updater/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_state_updater build --build-base /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build install --record /home/iwatakazuma/dobot_ws/build/dobot_state_updater/install.log --single-version-externally-managed install_data
+[19.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_demos/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_demos build --build-base /home/iwatakazuma/dobot_ws/build/dobot_demos/build install --record /home/iwatakazuma/dobot_ws/build/dobot_demos/install.log --single-version-externally-managed install_data
+[19.960s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_diagnostics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/install.log --single-version-externally-managed install_data
+[19.972s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data
+[19.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_kinematics': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_kinematics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_kinematics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_kinematics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_kinematics/install.log --single-version-externally-managed install_data
+[20.734s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing' for CMake module files
+[20.735s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_homing' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_homing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_homing build --build-base /home/iwatakazuma/dobot_ws/build/dobot_homing/build install --record /home/iwatakazuma/dobot_ws/build/dobot_homing/install.log --single-version-externally-managed install_data
+[20.736s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing' for CMake config files
+[20.737s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing/lib'
+[20.737s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing/bin'
+[20.737s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/pkgconfig/dobot_homing.pc'
+[20.738s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing/lib/python3.10/site-packages'
+[20.738s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_homing', 'pythonpath')
+[20.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/pythonpath.ps1'
+[20.740s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/pythonpath.dsv'
+[20.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/hook/pythonpath.sh'
+[20.742s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_homing/bin'
+[20.742s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_homing)
+[20.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/package.ps1'
+[20.745s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/package.dsv'
+[20.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/package.sh'
+[20.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/package.bash'
+[20.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_homing/share/dobot_homing/package.zsh'
+[20.748s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_homing/share/colcon-core/packages/dobot_homing)
+[20.815s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector' for CMake module files
+[20.817s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_end_effector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_end_effector build --build-base /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build install --record /home/iwatakazuma/dobot_ws/build/dobot_end_effector/install.log --single-version-externally-managed install_data
+[20.817s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector' for CMake config files
+[20.818s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib'
+[20.818s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/bin'
+[20.818s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/pkgconfig/dobot_end_effector.pc'
+[20.819s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages'
+[20.819s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_end_effector', 'pythonpath')
+[20.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/pythonpath.ps1'
+[20.820s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/pythonpath.dsv'
+[20.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/hook/pythonpath.sh'
+[20.821s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/bin'
+[20.821s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_end_effector)
+[20.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/package.ps1'
+[20.822s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/package.dsv'
+[20.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/package.sh'
+[20.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/package.bash'
+[20.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector/package.zsh'
+[20.824s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/colcon-core/packages/dobot_end_effector)
+[21.082s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos' for CMake module files
+[21.083s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_demos/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_demos build --build-base /home/iwatakazuma/dobot_ws/build/dobot_demos/build install --record /home/iwatakazuma/dobot_ws/build/dobot_demos/install.log --single-version-externally-managed install_data
+[21.084s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos' for CMake config files
+[21.085s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos/lib'
+[21.085s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos/bin'
+[21.085s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/pkgconfig/dobot_demos.pc'
+[21.086s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages'
+[21.086s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_demos', 'pythonpath')
+[21.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/pythonpath.ps1'
+[21.087s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/pythonpath.dsv'
+[21.088s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/hook/pythonpath.sh'
+[21.090s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_demos/bin'
+[21.090s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_demos)
+[21.090s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/package.ps1'
+[21.092s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/package.dsv'
+[21.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/package.sh'
+[21.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/package.bash'
+[21.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_demos/share/dobot_demos/package.zsh'
+[21.095s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_demos/share/colcon-core/packages/dobot_demos)
+[21.103s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater' for CMake module files
+[21.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_state_updater' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_state_updater/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_state_updater build --build-base /home/iwatakazuma/dobot_ws/build/dobot_state_updater/build install --record /home/iwatakazuma/dobot_ws/build/dobot_state_updater/install.log --single-version-externally-managed install_data
+[21.105s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater' for CMake config files
+[21.106s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib'
+[21.106s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/bin'
+[21.106s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/pkgconfig/dobot_state_updater.pc'
+[21.106s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/lib/python3.10/site-packages'
+[21.106s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_state_updater', 'pythonpath')
+[21.107s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/pythonpath.ps1'
+[21.108s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/pythonpath.dsv'
+[21.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/hook/pythonpath.sh'
+[21.110s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/bin'
+[21.110s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_state_updater)
+[21.111s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/package.ps1'
+[21.112s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/package.dsv'
+[21.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/package.sh'
+[21.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/package.bash'
+[21.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/dobot_state_updater/package.zsh'
+[21.116s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_state_updater/share/colcon-core/packages/dobot_state_updater)
+[21.145s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion' for CMake module files
+[21.146s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data
+[21.146s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion' for CMake config files
+[21.147s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion/lib'
+[21.148s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion/bin'
+[21.148s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/pkgconfig/dobot_motion.pc'
+[21.148s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages'
+[21.148s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_motion', 'pythonpath')
+[21.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/pythonpath.ps1'
+[21.150s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/pythonpath.dsv'
+[21.150s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/hook/pythonpath.sh'
+[21.151s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_motion/bin'
+[21.151s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_motion)
+[21.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/package.ps1'
+[21.153s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/package.dsv'
+[21.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/package.sh'
+[21.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/package.bash'
+[21.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/package.zsh'
+[21.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_motion/share/colcon-core/packages/dobot_motion)
+[21.157s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics' for CMake module files
+[21.158s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_kinematics' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_kinematics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_kinematics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_kinematics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_kinematics/install.log --single-version-externally-managed install_data
+[21.158s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics' for CMake config files
+[21.159s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/lib'
+[21.159s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/bin'
+[21.159s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/lib/pkgconfig/dobot_kinematics.pc'
+[21.160s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/lib/python3.10/site-packages'
+[21.160s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_kinematics', 'pythonpath')
+[21.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/pythonpath.ps1'
+[21.161s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/pythonpath.dsv'
+[21.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/hook/pythonpath.sh'
+[21.163s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/bin'
+[21.163s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_kinematics)
+[21.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/package.ps1'
+[21.165s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/package.dsv'
+[21.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/package.sh'
+[21.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/package.bash'
+[21.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/dobot_kinematics/package.zsh'
+[21.166s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_kinematics/share/colcon-core/packages/dobot_kinematics)
+[21.172s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics' for CMake module files
+[21.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_diagnostics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/install.log --single-version-externally-managed install_data
+[21.173s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics' for CMake config files
+[21.174s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib'
+[21.174s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/bin'
+[21.174s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/pkgconfig/dobot_diagnostics.pc'
+[21.175s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages'
+[21.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('dobot_diagnostics', 'pythonpath')
+[21.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/pythonpath.ps1'
+[21.176s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/pythonpath.dsv'
+[21.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/hook/pythonpath.sh'
+[21.177s] Level 1:colcon.colcon_core.environment:checking '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/bin'
+[21.177s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dobot_diagnostics)
+[21.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/package.ps1'
+[21.178s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/package.dsv'
+[21.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/package.sh'
+[21.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/package.bash'
+[21.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/package.zsh'
+[21.180s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/colcon-core/packages/dobot_diagnostics)
+[21.181s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[21.181s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[21.181s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[21.181s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[21.190s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[21.190s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[21.191s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[21.212s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[21.213s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/iwatakazuma/dobot_ws/install/local_setup.ps1'
+[21.214s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/iwatakazuma/dobot_ws/install/_local_setup_util_ps1.py'
+[21.215s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/iwatakazuma/dobot_ws/install/setup.ps1'
+[21.217s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/iwatakazuma/dobot_ws/install/local_setup.sh'
+[21.218s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/iwatakazuma/dobot_ws/install/_local_setup_util_sh.py'
+[21.218s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/iwatakazuma/dobot_ws/install/setup.sh'
+[21.219s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/iwatakazuma/dobot_ws/install/local_setup.bash'
+[21.220s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/iwatakazuma/dobot_ws/install/setup.bash'
+[21.221s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/iwatakazuma/dobot_ws/install/local_setup.zsh'
+[21.222s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/iwatakazuma/dobot_ws/install/setup.zsh'

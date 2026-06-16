@@ -1,0 +1,527 @@
+[0.034s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+[1.166s] -- The C compiler identification is GNU 11.4.0
+[1.167s] -- The CXX compiler identification is GNU 11.4.0
+[1.167s] -- Detecting C compiler ABI info
+[1.168s] -- Detecting C compiler ABI info - done
+[1.168s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.169s] -- Detecting C compile features
+[1.169s] -- Detecting C compile features - done
+[1.169s] -- Detecting CXX compiler ABI info
+[1.169s] -- Detecting CXX compiler ABI info - done
+[1.169s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.169s] -- Detecting CXX compile features
+[1.170s] -- Detecting CXX compile features - done
+[1.170s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.170s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.170s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.170s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.171s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.171s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.171s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[1.171s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.934s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.842s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.975s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.981s] CMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[3.981s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[3.981s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[3.981s]   the cmake_policy command to set the policy and suppress this warning.
+[3.981s] 
+[3.981s] Call Stack (most recent call first):
+[3.981s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.981s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.981s]   CMakeLists.txt:18 (rosidl_generate_interfaces)
+[3.982s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.982s] 
+[4.010s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.013s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.013s] CMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[4.013s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.014s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.014s]   the cmake_policy command to set the policy and suppress this warning.
+[4.014s] 
+[4.014s] Call Stack (most recent call first):
+[4.014s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[4.014s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.014s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.014s]   CMakeLists.txt:18 (rosidl_generate_interfaces)
+[4.014s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.015s] 
+[4.042s] CMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[4.042s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.043s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.043s]   the cmake_policy command to set the policy and suppress this warning.
+[4.043s] 
+[4.043s] Call Stack (most recent call first):
+[4.043s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[4.043s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.043s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.043s]   CMakeLists.txt:18 (rosidl_generate_interfaces)
+[4.043s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.043s] 
+[4.058s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.058s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.058s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.058s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.090s] -- Found PythonExtra: .so  
+[4.468s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.495s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.498s] -- Added test 'lint_cmake' to check CMake code style
+[4.499s] -- Added test 'xmllint' to check XML markup files
+[4.502s] -- Configuring done (4.5s)
+[4.571s] -- Generating done (0.1s)
+[4.590s] -- Build files have been written to: /home/iwatakazuma/dobot_ws/build/dobot_msgs
+[4.606s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_msgs
+[4.608s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+[4.652s] [  1%] Generating C code for ROS interfaces
+[4.660s] [  2%] Generating Rust code for ROS interfaces
+[4.661s] [  3%] Generating C++ code for ROS interfaces
+[4.666s] [  3%] Built target ament_cmake_python_copy_dobot_msgs
+[5.278s] running egg_info
+[5.279s] creating dobot_msgs.egg-info
+[5.307s] writing dobot_msgs.egg-info/PKG-INFO
+[5.307s] writing dependency_links to dobot_msgs.egg-info/dependency_links.txt
+[5.307s] writing top-level names to dobot_msgs.egg-info/top_level.txt
+[5.308s] writing manifest file 'dobot_msgs.egg-info/SOURCES.txt'
+[5.391s] reading manifest file 'dobot_msgs.egg-info/SOURCES.txt'
+[5.392s] writing manifest file 'dobot_msgs.egg-info/SOURCES.txt'
+[5.406s] [  3%] Built target dobot_msgs__rs
+[5.461s] [  3%] Built target ament_cmake_python_build_dobot_msgs_egg
+[6.328s] [  3%] Built target dobot_msgs__cpp
+[6.337s] [  6%] Generating C++ introspection for ROS interfaces
+[6.337s] [  6%] Generating C++ type support dispatch for ROS interfaces
+[6.337s] [  6%] Generating C++ type support for eProsima Fast-RTPS
+[6.573s] [ 11%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/action/detail/sliding_rail__functions.c.o
+[6.573s] [ 11%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/srv/detail/evaluate_ptp_trajectory__functions.c.o
+[6.573s] [ 11%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/msg/detail/dobot_alarm_codes__functions.c.o
+[6.574s] [ 11%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/msg/detail/gripper_status__functions.c.o
+[6.576s] [ 13%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/srv/detail/gripper_control__functions.c.o
+[6.578s] [ 14%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/srv/detail/execute_homing_procedure__functions.c.o
+[6.578s] [ 15%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/srv/detail/suction_cup_control__functions.c.o
+[6.578s] [ 12%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_c.dir/rosidl_generator_c/dobot_msgs/action/detail/point_to_point__functions.c.o
+[6.812s] [ 17%] Linking C shared library libdobot_msgs__rosidl_generator_c.so
+[6.857s] [ 17%] Built target dobot_msgs__rosidl_generator_c
+[6.866s] [ 19%] Generating C type support dispatch for ROS interfaces
+[6.867s] [ 19%] Generating C type support for eProsima Fast-RTPS
+[6.867s] [ 20%] Generating C introspection for ROS interfaces
+[7.584s] [ 23%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/action/point_to_point__type_support.cpp.o
+[7.585s] [ 23%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/msg/dobot_alarm_codes__type_support.cpp.o
+[7.585s] [ 23%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/action/sliding_rail__type_support.cpp.o
+[7.585s] [ 25%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/msg/gripper_status__type_support.cpp.o
+[7.585s] [ 26%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/srv/evaluate_ptp_trajectory__type_support.cpp.o
+[7.590s] [ 27%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/srv/execute_homing_procedure__type_support.cpp.o
+[7.591s] [ 28%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/srv/gripper_control__type_support.cpp.o
+[8.005s] [ 29%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/action/point_to_point__type_support.cpp.o
+[8.053s] [ 30%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/action/detail/point_to_point__type_support.cpp.o
+[8.124s] [ 31%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/action/sliding_rail__type_support.cpp.o
+[8.134s] [ 32%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dobot_msgs/srv/suction_cup_control__type_support.cpp.o
+[8.228s] [ 34%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/msg/dobot_alarm_codes__type_support.cpp.o
+[8.228s] [ 35%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/msg/gripper_status__type_support.cpp.o
+[8.276s] [ 36%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/srv/evaluate_ptp_trajectory__type_support.cpp.o
+[8.297s] [ 37%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/action/detail/sliding_rail__type_support.cpp.o
+[8.297s] [ 38%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/srv/execute_homing_procedure__type_support.cpp.o
+[8.321s] [ 39%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.cpp.o
+[8.330s] [ 40%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/msg/detail/gripper_status__type_support.cpp.o
+[8.343s] [ 42%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/srv/gripper_control__type_support.cpp.o
+[8.414s] [ 43%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dobot_msgs/srv/suction_cup_control__type_support.cpp.o
+[8.483s] [ 44%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.cpp.o
+[8.544s] [ 46%] Linking CXX shared library libdobot_msgs__rosidl_typesupport_c.so
+[8.544s] [ 46%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/srv/detail/execute_homing_procedure__type_support.cpp.o
+[8.649s] [ 47%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/action/detail/dds_fastrtps/point_to_point__type_support.cpp.o
+[8.649s] [ 47%] Built target dobot_msgs__rosidl_typesupport_c
+[8.653s] [ 48%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/srv/detail/gripper_control__type_support.cpp.o
+[8.666s] [ 50%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dobot_msgs/srv/detail/suction_cup_control__type_support.cpp.o
+[8.692s] [ 51%] Linking CXX shared library libdobot_msgs__rosidl_typesupport_cpp.so
+[8.750s] [ 52%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/action/detail/point_to_point__type_support.c.o
+[8.754s] [ 52%] Built target dobot_msgs__rosidl_typesupport_cpp
+[8.818s] [ 53%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/action/detail/dds_fastrtps/sliding_rail__type_support.cpp.o
+[8.838s] [ 54%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/action/detail/point_to_point__type_support_c.cpp.o
+[9.000s] [ 55%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/action/detail/sliding_rail__type_support.c.o
+[9.161s] [ 56%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.c.o
+[9.242s] [ 57%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/action/detail/sliding_rail__type_support_c.cpp.o
+[9.336s] [ 59%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/msg/detail/gripper_status__type_support.c.o
+[9.404s] [ 60%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/msg/detail/dds_fastrtps/dobot_alarm_codes__type_support.cpp.o
+[9.415s] [ 61%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/msg/detail/dobot_alarm_codes__type_support_c.cpp.o
+[9.453s] [ 62%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.c.o
+[9.462s] [ 63%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/msg/detail/gripper_status__type_support_c.cpp.o
+[9.500s] [ 64%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support_c.cpp.o
+[9.503s] [ 65%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/srv/detail/execute_homing_procedure__type_support.c.o
+[9.552s] [ 67%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/srv/detail/execute_homing_procedure__type_support_c.cpp.o
+[9.570s] [ 68%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/msg/detail/dds_fastrtps/gripper_status__type_support.cpp.o
+[9.577s] [ 69%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/srv/detail/gripper_control__type_support.c.o
+[9.604s] [ 70%] Linking CXX shared library libdobot_msgs__rosidl_typesupport_introspection_cpp.so
+[9.671s] [ 71%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dobot_msgs/srv/detail/suction_cup_control__type_support.c.o
+[9.823s] [ 72%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/srv/detail/gripper_control__type_support_c.cpp.o
+[9.844s] [ 73%] Linking C shared library libdobot_msgs__rosidl_typesupport_introspection_c.so
+[9.864s] [ 73%] Built target dobot_msgs__rosidl_typesupport_introspection_cpp
+[9.878s] [ 75%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dobot_msgs/srv/detail/suction_cup_control__type_support_c.cpp.o
+[9.976s] [ 75%] Built target dobot_msgs__rosidl_typesupport_introspection_c
+[9.991s] [ 76%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/srv/detail/dds_fastrtps/evaluate_ptp_trajectory__type_support.cpp.o
+[10.006s] [ 77%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/srv/detail/dds_fastrtps/execute_homing_procedure__type_support.cpp.o
+[10.029s] [ 78%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/srv/detail/dds_fastrtps/gripper_control__type_support.cpp.o
+[10.066s] [ 79%] Building CXX object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dobot_msgs/srv/detail/dds_fastrtps/suction_cup_control__type_support.cpp.o
+[10.521s] [ 80%] Linking CXX shared library libdobot_msgs__rosidl_typesupport_fastrtps_c.so
+[10.689s] [ 80%] Built target dobot_msgs__rosidl_typesupport_fastrtps_c
+[10.838s] [ 81%] Linking CXX shared library libdobot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.949s] [ 81%] Built target dobot_msgs__rosidl_typesupport_fastrtps_cpp
+[10.966s] [ 81%] Built target dobot_msgs
+[10.988s] [ 82%] Generating Python code for ROS interfaces
+[13.638s] [ 82%] Built target dobot_msgs__py
+[13.667s] [ 86%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/msg/_gripper_status_s.c.o
+[13.668s] [ 86%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/msg/_dobot_alarm_codes_s.c.o
+[13.668s] [ 86%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/action/_sliding_rail_s.c.o
+[13.668s] [ 88%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/srv/_evaluate_ptp_trajectory_s.c.o
+[13.669s] [ 88%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/srv/_execute_homing_procedure_s.c.o
+[13.669s] [ 90%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/action/_point_to_point_s.c.o
+[13.669s] [ 90%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/srv/_gripper_control_s.c.o
+[13.669s] [ 92%] Building C object CMakeFiles/dobot_msgs__rosidl_generator_py.dir/rosidl_generator_py/dobot_msgs/srv/_suction_cup_control_s.c.o
+[13.921s] [ 93%] Linking C shared library rosidl_generator_py/dobot_msgs/libdobot_msgs__rosidl_generator_py.so
+[13.973s] [ 93%] Built target dobot_msgs__rosidl_generator_py
+[13.993s] [ 96%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[13.993s] [ 96%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_c.c.o
+[13.993s] [ 96%] Building C object CMakeFiles/dobot_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[14.220s] [ 97%] Linking C shared library rosidl_generator_py/dobot_msgs/dobot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.274s] [ 98%] Linking C shared library rosidl_generator_py/dobot_msgs/dobot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.275s] [ 98%] Built target dobot_msgs__rosidl_typesupport_fastrtps_c__pyext
+[14.303s] [100%] Linking C shared library rosidl_generator_py/dobot_msgs/dobot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.335s] [100%] Built target dobot_msgs__rosidl_typesupport_introspection_c__pyext
+[14.351s] [100%] Built target dobot_msgs__rosidl_typesupport_c__pyext
+[14.362s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_msgs -- -j12 -l12
+[14.364s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs
+[14.369s] -- Install configuration: ""
+[14.370s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/ament_index/resource_index/rosidl_interfaces/dobot_msgs
+[14.370s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.371s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.371s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/sliding_rail.h
+[14.372s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.373s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__functions.c
+[14.373s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__functions.c
+[14.373s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__struct.h
+[14.373s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__type_support.h
+[14.374s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__struct.h
+[14.374s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__functions.h
+[14.374s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__type_support.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__functions.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/point_to_point.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/rosidl_generator_c__visibility_control.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__functions.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__type_support.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__functions.h
+[14.375s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__functions.c
+[14.376s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__functions.c
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__struct.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__struct.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/gripper_status.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/dobot_alarm_codes.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/gripper_control.h
+[14.377s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.378s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__struct.h
+[14.378s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__functions.h
+[14.378s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__type_support.h
+[14.378s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__struct.h
+[14.378s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__functions.h
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__struct.h
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__type_support.h
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__functions.c
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__type_support.h
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__functions.h
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__functions.c
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__functions.c
+[14.379s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__struct.h
+[14.380s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__functions.h
+[14.380s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.h
+[14.380s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__functions.c
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/execute_homing_procedure.h
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/suction_cup_control.h
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/evaluate_ptp_trajectory.h
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/library_path.sh
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/library_path.dsv
+[14.381s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_generator_c.so
+[14.381s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_generator_c.so" to ""
+[14.382s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.382s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.382s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.382s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__rosidl_typesupport_fastrtps_c.h
+[14.382s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__rosidl_typesupport_fastrtps_c.h
+[14.382s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.382s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[14.382s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__rosidl_typesupport_fastrtps_c.h
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__rosidl_typesupport_fastrtps_c.h
+[14.383s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.383s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__rosidl_typesupport_fastrtps_c.h
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__rosidl_typesupport_fastrtps_c.h
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__rosidl_typesupport_fastrtps_c.h
+[14.383s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__rosidl_typesupport_fastrtps_c.h
+[14.384s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_fastrtps_c.so
+[14.384s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[14.384s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.385s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.385s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.385s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__rosidl_typesupport_introspection_c.h
+[14.385s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__type_support.c
+[14.385s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__type_support.c
+[14.385s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__rosidl_typesupport_introspection_c.h
+[14.386s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.386s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.386s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__rosidl_typesupport_introspection_c.h
+[14.386s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__type_support.c
+[14.386s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__rosidl_typesupport_introspection_c.h
+[14.386s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.c
+[14.386s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[14.386s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.386s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__rosidl_typesupport_introspection_c.h
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__type_support.c
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__type_support.c
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__rosidl_typesupport_introspection_c.h
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__rosidl_typesupport_introspection_c.h
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__type_support.c
+[14.387s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__rosidl_typesupport_introspection_c.h
+[14.388s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.c
+[14.388s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_introspection_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_introspection_c.so" to ""
+[14.388s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_c.so" to ""
+[14.388s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.388s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.388s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/point_to_point.hpp
+[14.388s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__builder.hpp
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__traits.hpp
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__type_support.hpp
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__type_support.hpp
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__struct.hpp
+[14.389s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__builder.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__struct.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__traits.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/sliding_rail.hpp
+[14.390s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.390s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__traits.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__type_support.hpp
+[14.390s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__struct.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__struct.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__traits.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__builder.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__builder.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/gripper_status.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/dobot_alarm_codes.hpp
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[14.391s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.391s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/execute_homing_procedure.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/evaluate_ptp_trajectory.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/suction_cup_control.hpp
+[14.392s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__struct.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__builder.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__builder.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__traits.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__traits.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__traits.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__type_support.hpp
+[14.392s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__builder.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__type_support.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__struct.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__struct.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__struct.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__type_support.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__builder.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__traits.hpp
+[14.393s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/gripper_control.hpp
+[14.393s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.394s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.394s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/dds_fastrtps
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__rosidl_typesupport_fastrtps_cpp.hpp
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__rosidl_typesupport_fastrtps_cpp.hpp
+[14.394s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[14.394s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dds_fastrtps
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__rosidl_typesupport_fastrtps_cpp.hpp
+[14.394s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[14.395s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.395s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__rosidl_typesupport_fastrtps_cpp.hpp
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/dds_fastrtps
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__rosidl_typesupport_fastrtps_cpp.hpp
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__rosidl_typesupport_fastrtps_cpp.hpp
+[14.395s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[14.395s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[14.395s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs
+[14.396s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action
+[14.396s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__rosidl_typesupport_introspection_cpp.hpp
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__type_support.cpp
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/point_to_point__type_support.cpp
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/action/detail/sliding_rail__rosidl_typesupport_introspection_cpp.hpp
+[14.396s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg
+[14.396s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__type_support.cpp
+[14.396s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__type_support.cpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/msg/detail/dobot_alarm_codes__rosidl_typesupport_introspection_cpp.hpp
+[14.397s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv
+[14.397s] -- Up-to-date: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__type_support.cpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__type_support.cpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/suction_cup_control__rosidl_typesupport_introspection_cpp.hpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__rosidl_typesupport_introspection_cpp.hpp
+[14.397s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/evaluate_ptp_trajectory__type_support.cpp
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/execute_homing_procedure__rosidl_typesupport_introspection_cpp.hpp
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/include/dobot_msgs/dobot_msgs/srv/detail/gripper_control__type_support.cpp
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_introspection_cpp.so
+[14.398s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_cpp.so
+[14.398s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_typesupport_cpp.so" to ""
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/pythonpath.sh
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/pythonpath.dsv
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs-1.0.0-py3.10.egg-info
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[14.398s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_c.c
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/__init__.py
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/__init__.py
+[14.399s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_point_to_point_s.c
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_sliding_rail.py
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_sliding_rail_s.c
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_point_to_point.py
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_dobot_alarm_codes.py
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/__init__.py
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_gripper_status_s.c
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_gripper_status.py
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_dobot_alarm_codes_s.c
+[14.400s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/_dobot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/libdobot_msgs__rosidl_generator_py.so
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/__init__.py
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_execute_homing_procedure.py
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_execute_homing_procedure_s.c
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_evaluate_ptp_trajectory_s.c
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_suction_cup_control_s.c
+[14.401s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_suction_cup_control.py
+[14.402s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_gripper_control.py
+[14.402s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_gripper_control_s.c
+[14.402s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_evaluate_ptp_trajectory.py
+[14.402s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.470s] Listing '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs'...
+[14.470s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/__init__.py'...
+[14.471s] Listing '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/__init__.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_point_to_point.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/action/_sliding_rail.py'...
+[14.471s] Listing '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/__init__.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_dobot_alarm_codes.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/msg/_gripper_status.py'...
+[14.471s] Listing '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/__init__.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_evaluate_ptp_trajectory.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_execute_homing_procedure.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_gripper_control.py'...
+[14.471s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/srv/_suction_cup_control.py'...
+[14.477s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.477s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.478s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.478s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.479s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.479s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages/dobot_msgs/dobot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.479s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_generator_py.so
+[14.480s] -- Set non-toolchain portion of runtime path of "/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib/libdobot_msgs__rosidl_generator_py.so" to ""
+[14.480s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/ament_index/resource_index/rust_packages/dobot_msgs
+[14.480s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust
+[14.480s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/lib.rs
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/action
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/action/rmw.rs
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/msg
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/msg/rmw.rs
+[14.481s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/srv
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/srv/rmw.rs
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/srv.rs
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/msg.rs
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/src/action.rs
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/build.rs
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/rust/Cargo.toml
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/action/PointToPoint.idl
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/action/SlidingRail.idl
+[14.482s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/msg/DobotAlarmCodes.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/msg/GripperStatus.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/EvaluatePTPTrajectory.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/ExecuteHomingProcedure.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/GripperControl.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/SuctionCupControl.idl
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/action/PointToPoint.action
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/action/SlidingRail.action
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/msg/DobotAlarmCodes.msg
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/msg/GripperStatus.msg
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/EvaluatePTPTrajectory.srv
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/EvaluatePTPTrajectory_Request.msg
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/EvaluatePTPTrajectory_Response.msg
+[14.483s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/ExecuteHomingProcedure.srv
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/ExecuteHomingProcedure_Request.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/ExecuteHomingProcedure_Response.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/GripperControl.srv
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/GripperControl_Request.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/GripperControl_Response.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/SuctionCupControl.srv
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/SuctionCupControl_Request.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/srv/SuctionCupControl_Response.msg
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/ament_index/resource_index/package_run_dependencies/dobot_msgs
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/ament_index/resource_index/parent_prefix_path/dobot_msgs
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/ament_prefix_path.sh
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/ament_prefix_path.dsv
+[14.484s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/path.sh
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/environment/path.dsv
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/local_setup.bash
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/local_setup.sh
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/local_setup.zsh
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/local_setup.dsv
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.dsv
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/ament_index/resource_index/packages/dobot_msgs
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_generator_cExport.cmake
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_generator_cExport-noconfig.cmake
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[14.485s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_cExport.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_generator_cppExport.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[14.486s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_cppExport.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_generator_pyExport.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/export_dobot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/rosidl_cmake-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[14.487s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgsConfig.cmake
+[14.488s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/cmake/dobot_msgsConfig-version.cmake
+[14.488s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_msgs/share/dobot_msgs/package.xml
+[14.490s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_msgs

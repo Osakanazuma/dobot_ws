@@ -1,0 +1,52 @@
+[2.707s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_visualization_tools build --build-base /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build install --record /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/install.log --single-version-externally-managed install_data
+[3.426s] running egg_info
+[3.427s] creating ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info
+[3.459s] writing ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/PKG-INFO
+[3.460s] writing dependency_links to ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/dependency_links.txt
+[3.460s] writing entry points to ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/entry_points.txt
+[3.460s] writing requirements to ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/requires.txt
+[3.460s] writing top-level names to ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/top_level.txt
+[3.460s] writing manifest file '../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/SOURCES.txt'
+[3.493s] reading manifest file '../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/SOURCES.txt'
+[3.494s] writing manifest file '../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info/SOURCES.txt'
+[3.495s] running build
+[3.495s] running build_py
+[3.495s] creating /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build
+[3.495s] creating /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib
+[3.496s] creating /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] copying dobot_visualization_tools/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] copying dobot_visualization_tools/camera_range.py -> /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] copying dobot_visualization_tools/trajectory_markers.py -> /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] copying dobot_visualization_tools/int_marker.py -> /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] copying dobot_visualization_tools/dobot_range.py -> /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools
+[3.496s] running install
+[3.503s] running install_lib
+[3.521s] creating /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.521s] copying /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.522s] copying /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools/camera_range.py -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.522s] copying /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools/trajectory_markers.py -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.522s] copying /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools/int_marker.py -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.522s] copying /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build/lib/dobot_visualization_tools/dobot_range.py -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools
+[3.522s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools/__init__.py to __init__.cpython-310.pyc
+[3.522s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools/camera_range.py to camera_range.cpython-310.pyc
+[3.523s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools/trajectory_markers.py to trajectory_markers.cpython-310.pyc
+[3.523s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools/int_marker.py to int_marker.cpython-310.pyc
+[3.527s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools/dobot_range.py to dobot_range.cpython-310.pyc
+[3.527s] running install_data
+[3.528s] creating /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/ament_index
+[3.528s] creating /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/ament_index/resource_index
+[3.528s] creating /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/ament_index/resource_index/packages
+[3.528s] copying resource/dobot_visualization_tools -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/ament_index/resource_index/packages
+[3.528s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools
+[3.528s] creating /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/dae_models
+[3.528s] copying dae_models/dobot_range.dae -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/dae_models
+[3.528s] copying dae_models/realsense_FOV.dae -> /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/share/dobot_visualization_tools/dae_models
+[3.529s] running install_egg_info
+[3.546s] Copying ../../../build/dobot_visualization_tools/dobot_visualization_tools.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages/dobot_visualization_tools-1.0.0-py3.10.egg-info
+[3.547s] running install_scripts
+[3.615s] Installing int_marker script to /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/dobot_visualization_tools
+[3.615s] Installing show_camera_FOV script to /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/dobot_visualization_tools
+[3.616s] Installing show_dobot_range script to /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/dobot_visualization_tools
+[3.616s] Installing show_trajectory script to /home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/dobot_visualization_tools
+[3.616s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/install.log'
+[3.692s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_visualization_tools' returned '0': PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_visualization_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_visualization_tools build --build-base /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/build install --record /home/iwatakazuma/dobot_ws/build/dobot_visualization_tools/install.log --single-version-externally-managed install_data

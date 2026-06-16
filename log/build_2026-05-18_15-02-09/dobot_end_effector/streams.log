@@ -1,0 +1,41 @@
+[4.560s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_end_effector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_end_effector build --build-base /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build install --record /home/iwatakazuma/dobot_ws/build/dobot_end_effector/install.log --single-version-externally-managed install_data
+[5.298s] running egg_info
+[5.299s] creating ../../../build/dobot_end_effector/dobot_end_effector.egg-info
+[5.350s] writing ../../../build/dobot_end_effector/dobot_end_effector.egg-info/PKG-INFO
+[5.351s] writing dependency_links to ../../../build/dobot_end_effector/dobot_end_effector.egg-info/dependency_links.txt
+[5.352s] writing entry points to ../../../build/dobot_end_effector/dobot_end_effector.egg-info/entry_points.txt
+[5.352s] writing requirements to ../../../build/dobot_end_effector/dobot_end_effector.egg-info/requires.txt
+[5.352s] writing top-level names to ../../../build/dobot_end_effector/dobot_end_effector.egg-info/top_level.txt
+[5.352s] writing manifest file '../../../build/dobot_end_effector/dobot_end_effector.egg-info/SOURCES.txt'
+[5.416s] reading manifest file '../../../build/dobot_end_effector/dobot_end_effector.egg-info/SOURCES.txt'
+[5.417s] writing manifest file '../../../build/dobot_end_effector/dobot_end_effector.egg-info/SOURCES.txt'
+[5.419s] running build
+[5.419s] running build_py
+[5.419s] creating /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build
+[5.419s] creating /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib
+[5.419s] creating /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector
+[5.420s] copying dobot_end_effector/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector
+[5.420s] copying dobot_end_effector/gripper_server.py -> /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector
+[5.420s] copying dobot_end_effector/suction_cup_server.py -> /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector
+[5.420s] running install
+[5.428s] running install_lib
+[5.456s] creating /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector
+[5.456s] copying /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector
+[5.456s] copying /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector/gripper_server.py -> /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector
+[5.456s] copying /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build/lib/dobot_end_effector/suction_cup_server.py -> /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector
+[5.457s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector/__init__.py to __init__.cpython-310.pyc
+[5.457s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector/gripper_server.py to gripper_server.cpython-310.pyc
+[5.459s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector/suction_cup_server.py to suction_cup_server.cpython-310.pyc
+[5.459s] running install_data
+[5.460s] creating /home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/ament_index
+[5.460s] creating /home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/ament_index/resource_index
+[5.460s] creating /home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/ament_index/resource_index/packages
+[5.460s] copying resource/dobot_end_effector -> /home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/ament_index/resource_index/packages
+[5.460s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_end_effector/share/dobot_end_effector
+[5.460s] running install_egg_info
+[5.483s] Copying ../../../build/dobot_end_effector/dobot_end_effector.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages/dobot_end_effector-1.0.0-py3.10.egg-info
+[5.484s] running install_scripts
+[5.615s] Installing gripper_server script to /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/dobot_end_effector
+[5.615s] Installing suction_cup_server script to /home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/dobot_end_effector
+[5.615s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_end_effector/install.log'
+[5.724s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_end_effector' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_end_effector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_end_effector/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_end_effector build --build-base /home/iwatakazuma/dobot_ws/build/dobot_end_effector/build install --record /home/iwatakazuma/dobot_ws/build/dobot_end_effector/install.log --single-version-externally-managed install_data

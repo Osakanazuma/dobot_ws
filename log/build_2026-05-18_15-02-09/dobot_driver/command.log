@@ -1,0 +1,6 @@
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver
+Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: dobot-vision
+Version: 0.1.0
+Summary: Camera-based object detection (ArUco) for Dobot Magician
+Maintainer: iwatakazuma
+Maintainer-email: corepiyo.8192@gmail.com
+License: MIT

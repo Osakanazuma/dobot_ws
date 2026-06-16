@@ -1,0 +1,66 @@
+[0.000000] (-) TimerEvent: {}
+[0.000454] (-) JobUnselected: {'identifier': 'dobot_bringup'}
+[0.000820] (-) JobUnselected: {'identifier': 'dobot_control_panel'}
+[0.001192] (-) JobUnselected: {'identifier': 'dobot_description'}
+[0.001361] (-) JobUnselected: {'identifier': 'dobot_diagnostics'}
+[0.001392] (-) JobUnselected: {'identifier': 'dobot_driver'}
+[0.001421] (-) JobUnselected: {'identifier': 'dobot_end_effector'}
+[0.001452] (-) JobUnselected: {'identifier': 'dobot_homing'}
+[0.001491] (-) JobUnselected: {'identifier': 'dobot_kinematics'}
+[0.001520] (-) JobUnselected: {'identifier': 'dobot_motion'}
+[0.001550] (-) JobUnselected: {'identifier': 'dobot_msgs'}
+[0.002083] (-) JobUnselected: {'identifier': 'dobot_state_updater'}
+[0.002121] (-) JobUnselected: {'identifier': 'dobot_visualization_tools'}
+[0.002166] (dobot_demos) JobQueued: {'identifier': 'dobot_demos', 'dependencies': OrderedDict([('dobot_msgs', '/home/iwatakazuma/dobot_ws/install/dobot_msgs')])}
+[0.002208] (dobot_demos) JobStarted: {'identifier': 'dobot_demos'}
+[0.099461] (-) TimerEvent: {}
+[0.199826] (-) TimerEvent: {}
+[0.300166] (-) TimerEvent: {}
+[0.400468] (-) TimerEvent: {}
+[0.500899] (-) TimerEvent: {}
+[0.601294] (-) TimerEvent: {}
+[0.701588] (-) TimerEvent: {}
+[0.801916] (-) TimerEvent: {}
+[0.902196] (-) TimerEvent: {}
+[1.002496] (-) TimerEvent: {}
+[1.102919] (-) TimerEvent: {}
+[1.203323] (-) TimerEvent: {}
+[1.296074] (dobot_demos) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/dobot_demos', 'build', '--build-base', '/home/iwatakazuma/dobot_ws/build/dobot_demos/build', 'install', '--record', '/home/iwatakazuma/dobot_ws/build/dobot_demos/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_demos', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/iwatakazuma', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-143_agent', 'USER': 'iwatakazuma', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"ja","osLocale":"ja-jp","resolvedLanguage":"ja","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/tcf.json","messagesFile":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/034f571df509819cc10b0c8129f66ef77a542f0e/nls.messages.json","corruptMarkerFile":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/corrupted.info"},"locale":"ja","availableLanguages":{"*":"ja"},"_languagePackId":"e7dbe83942986abc35127581df7b32c4.ja","_languagePackSupport":true,"_translationsConfigFile":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/tcf.json","_cacheRoot":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja","_resolvedLanguagePackCoreLocation":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/034f571df509819cc10b0c8129f66ef77a542f0e","_corruptedFile":"/home/iwatakazuma/.config/Code/clp/e7dbe83942986abc35127581df7b32c4.ja/corrupted.info"}', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/iwatakazuma', 'CHROME_DESKTOP': 'code.desktop', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/iwatakazuma/.nvm/versions/node/v22.22.0/bin', 'NVM_INC': '/home/iwatakazuma/.nvm/versions/node/v22.22.0/include/node', 'rvm_stored_umask': '0002', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-c7c9244c-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'rvm_user_install_flag': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '2920', 'SYSTEMD_EXEC_PID': '3198', 'IM_CONFIG_CHECK_ENV': '1', 'UNZIP': '-O CP932', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5464', 'NVM_DIR': '/home/iwatakazuma/.nvm', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'VSCODE_L10N_BUNDLE_LOCATION': 'file:///home/iwatakazuma/.vscode/extensions/ms-ceintl.vscode-language-pack-ja-1.118.2026051522/translations/extensions/vscode.json-language-features.i18n.json', 'COLCON_PREFIX_PATH': '/home/iwatakazuma/colcon_ws/install', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'humble', 'LOGNAME': 'iwatakazuma', 'rvm_bin_path': '/home/iwatakazuma/.rvm/bin', 'JOURNAL_STREAM': '8:15153', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'RUBY_VERSION': 'ruby-3.3.3', 'XDG_SESSION_CLASS': 'user', 'IRBRC': '/home/iwatakazuma/.rvm/rubies/ruby-3.3.3/.irbrc', 'USERNAME': 'iwatakazuma', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/home/iwatakazuma/.local/bin:/home/iwatakazuma/.local/bin:/home/iwatakazuma/.nvm/versions/node/v22.22.0/bin:/opt/ros/humble/bin:/home/iwatakazuma/.rvm/gems/ruby-3.3.3/bin:/home/iwatakazuma/.rvm/gems/ruby-3.3.3@global/bin:/home/iwatakazuma/.rvm/rubies/ruby-3.3.3/bin:/home/iwatakazuma/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin:/home/iwatakazuma/.rvm/bin', 'SESSION_MANAGER': 'local/iwatakazuma-dynabook-G83-KV:@/tmp/.ICE-unix/3164,unix/iwatakazuma-dynabook-G83-KV:/tmp/.ICE-unix/3164', 'INVOCATION_ID': 'daca6112726c43e081f4debec97be078', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'CLAUDE_EFFORT': 'xhigh', 'MY_RUBY_HOME': '/home/iwatakazuma/.rvm/rubies/ruby-3.3.3', 'DISPLAY': ':0', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'ja_JP.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XO4BP3', 'COPILOT_OTEL_ENABLED': 'true', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs:/home/iwatakazuma/colcon_ws/install/my_first_cpp_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'rvm_prefix': '/home/iwatakazuma', 'ELECTRON_RUN_AS_NODE': '1', 'rvm_loaded_flag': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '5f3b2fc8-caef-4c68-a183-c958dcc40aa9', 'GEM_HOME': '/home/iwatakazuma/.rvm/gems/ruby-3.3.3', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CLAUDECODE': '1', 'rvm_version': '1.29.12 (latest)', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/iwatakazuma/dobot_ws/build/dobot_demos', 'GEM_PATH': '/home/iwatakazuma/.rvm/gems/ruby-3.3.3:/home/iwatakazuma/.rvm/gems/ruby-3.3.3@global', 'ZIPINFO': '-O CP932', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/iwatakazuma/.config/Code/CachedData/034f571df509819cc10b0c8129f66ef77a542f0e', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/iwatakazuma/.vscode/extensions/anthropic.claude-code-2.1.143-linux-x64/resources/native-binary/claude', 'PYTHONPATH': '/home/iwatakazuma/dobot_ws/build/dobot_demos/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS': '1', 'rvm_path': '/home/iwatakazuma/.rvm', 'CMAKE_PREFIX_PATH': '/home/iwatakazuma/dobot_ws/install/dobot_msgs:/home/iwatakazuma/colcon_ws/install/my_first_cpp_pkg', 'VSCODE_PID': '5464', 'COPILOT_OTEL_EXPORTER_TYPE': 'file'}, 'shell': False}
+[1.303470] (-) TimerEvent: {}
+[1.403888] (-) TimerEvent: {}
+[1.504260] (-) TimerEvent: {}
+[1.604547] (-) TimerEvent: {}
+[1.704887] (-) TimerEvent: {}
+[1.767324] (dobot_demos) StdoutLine: {'line': b'running egg_info\n'}
+[1.797337] (dobot_demos) StdoutLine: {'line': b'writing ../../../build/dobot_demos/dobot_demos.egg-info/PKG-INFO\n'}
+[1.797870] (dobot_demos) StdoutLine: {'line': b'writing dependency_links to ../../../build/dobot_demos/dobot_demos.egg-info/dependency_links.txt\n'}
+[1.798256] (dobot_demos) StdoutLine: {'line': b'writing entry points to ../../../build/dobot_demos/dobot_demos.egg-info/entry_points.txt\n'}
+[1.798387] (dobot_demos) StdoutLine: {'line': b'writing requirements to ../../../build/dobot_demos/dobot_demos.egg-info/requires.txt\n'}
+[1.798496] (dobot_demos) StdoutLine: {'line': b'writing top-level names to ../../../build/dobot_demos/dobot_demos.egg-info/top_level.txt\n'}
+[1.805000] (-) TimerEvent: {}
+[1.834607] (dobot_demos) StdoutLine: {'line': b"reading manifest file '../../../build/dobot_demos/dobot_demos.egg-info/SOURCES.txt'\n"}
+[1.835766] (dobot_demos) StdoutLine: {'line': b"writing manifest file '../../../build/dobot_demos/dobot_demos.egg-info/SOURCES.txt'\n"}
+[1.836088] (dobot_demos) StdoutLine: {'line': b'running build\n'}
+[1.836211] (dobot_demos) StdoutLine: {'line': b'running build_py\n'}
+[1.836574] (dobot_demos) StdoutLine: {'line': b'copying dobot_demos/move_gui.py -> /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos\n'}
+[1.837056] (dobot_demos) StdoutLine: {'line': b'running install\n'}
+[1.844910] (dobot_demos) StdoutLine: {'line': b'running install_lib\n'}
+[1.864224] (dobot_demos) StdoutLine: {'line': b'copying /home/iwatakazuma/dobot_ws/build/dobot_demos/build/lib/dobot_demos/move_gui.py -> /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos\n'}
+[1.864983] (dobot_demos) StdoutLine: {'line': b'byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos/move_gui.py to move_gui.cpython-310.pyc\n'}
+[1.867794] (dobot_demos) StdoutLine: {'line': b'running install_data\n'}
+[1.868373] (dobot_demos) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.887835] (dobot_demos) StdoutLine: {'line': b"removing '/home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[1.888305] (dobot_demos) StdoutLine: {'line': b'Copying ../../../build/dobot_demos/dobot_demos.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/python3.10/site-packages/dobot_demos-1.0.0-py3.10.egg-info\n'}
+[1.889013] (dobot_demos) StdoutLine: {'line': b'running install_scripts\n'}
+[1.905128] (-) TimerEvent: {}
+[1.965192] (dobot_demos) StdoutLine: {'line': b'Installing move_gui script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.965582] (dobot_demos) StdoutLine: {'line': b'Installing test_gripper script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.965983] (dobot_demos) StdoutLine: {'line': b'Installing test_homing script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.966140] (dobot_demos) StdoutLine: {'line': b'Installing test_pick_and_place script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.966375] (dobot_demos) StdoutLine: {'line': b'Installing test_point_to_point script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.966527] (dobot_demos) StdoutLine: {'line': b'Installing test_suction_cup script to /home/iwatakazuma/dobot_ws/install/dobot_demos/lib/dobot_demos\n'}
+[1.966657] (dobot_demos) StdoutLine: {'line': b"writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_demos/install.log'\n"}
+[2.005279] (-) TimerEvent: {}
+[2.042612] (dobot_demos) CommandEnded: {'returncode': 0}
+[2.063341] (dobot_demos) JobEnded: {'identifier': 'dobot_demos', 'rc': 0}
+[2.064267] (-) EventReactorShutdown: {}

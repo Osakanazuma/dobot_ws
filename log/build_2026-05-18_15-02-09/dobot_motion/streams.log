@@ -1,0 +1,49 @@
+[4.863s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data
+[5.614s] running egg_info
+[5.616s] creating ../../../build/dobot_motion/dobot_motion.egg-info
+[5.669s] writing ../../../build/dobot_motion/dobot_motion.egg-info/PKG-INFO
+[5.669s] writing dependency_links to ../../../build/dobot_motion/dobot_motion.egg-info/dependency_links.txt
+[5.670s] writing entry points to ../../../build/dobot_motion/dobot_motion.egg-info/entry_points.txt
+[5.670s] writing requirements to ../../../build/dobot_motion/dobot_motion.egg-info/requires.txt
+[5.670s] writing top-level names to ../../../build/dobot_motion/dobot_motion.egg-info/top_level.txt
+[5.670s] writing manifest file '../../../build/dobot_motion/dobot_motion.egg-info/SOURCES.txt'
+[5.731s] reading manifest file '../../../build/dobot_motion/dobot_motion.egg-info/SOURCES.txt'
+[5.732s] writing manifest file '../../../build/dobot_motion/dobot_motion.egg-info/SOURCES.txt'
+[5.732s] running build
+[5.733s] running build_py
+[5.733s] creating /home/iwatakazuma/dobot_ws/build/dobot_motion/build
+[5.733s] creating /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib
+[5.733s] creating /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion
+[5.733s] copying dobot_motion/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion
+[5.734s] copying dobot_motion/PTP_server.py -> /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion
+[5.734s] copying dobot_motion/PTP_params_class.py -> /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion
+[5.734s] copying dobot_motion/sliding_rail_server.py -> /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion
+[5.734s] running install
+[5.744s] running install_lib
+[5.773s] creating /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion
+[5.773s] copying /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion
+[5.773s] copying /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion/PTP_server.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion
+[5.773s] copying /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion/PTP_params_class.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion
+[5.773s] copying /home/iwatakazuma/dobot_ws/build/dobot_motion/build/lib/dobot_motion/sliding_rail_server.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion
+[5.774s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion/__init__.py to __init__.cpython-310.pyc
+[5.775s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion/PTP_server.py to PTP_server.cpython-310.pyc
+[5.778s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion/PTP_params_class.py to PTP_params_class.cpython-310.pyc
+[5.780s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion/sliding_rail_server.py to sliding_rail_server.cpython-310.pyc
+[5.782s] running install_data
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_motion/share/ament_index
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_motion/share/ament_index/resource_index
+[5.782s] creating /home/iwatakazuma/dobot_ws/install/dobot_motion/share/ament_index/resource_index/packages
+[5.782s] copying resource/dobot_motion -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/ament_index/resource_index/packages
+[5.783s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion
+[5.783s] copying launch/dobot_rail.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion
+[5.783s] copying launch/dobot_PTP.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion
+[5.783s] creating /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/config
+[5.783s] copying config/PTP_motion_params.yaml -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/config
+[5.783s] copying config/sliding_rail_params.yaml -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion/config
+[5.783s] running install_egg_info
+[5.815s] Copying ../../../build/dobot_motion/dobot_motion.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion-1.0.0-py3.10.egg-info
+[5.816s] running install_scripts
+[5.941s] Installing PTP_server script to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/dobot_motion
+[5.941s] Installing sliding_rail_server script to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/dobot_motion
+[5.941s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_motion/install.log'
+[6.038s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data

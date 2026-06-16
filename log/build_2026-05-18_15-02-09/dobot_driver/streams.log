@@ -1,0 +1,74 @@
+[1.142s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+[1.863s] -- The C compiler identification is GNU 11.4.0
+[1.864s] -- The CXX compiler identification is GNU 11.4.0
+[1.864s] -- Detecting C compiler ABI info
+[1.864s] -- Detecting C compiler ABI info - done
+[1.864s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.864s] -- Detecting C compile features
+[1.864s] -- Detecting C compile features - done
+[1.865s] -- Detecting CXX compiler ABI info
+[1.865s] -- Detecting CXX compiler ABI info - done
+[1.865s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.866s] -- Detecting CXX compile features
+[1.866s] -- Detecting CXX compile features - done
+[1.866s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.866s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.148s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.289s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.291s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.292s] -- Added test 'lint_cmake' to check CMake code style
+[2.293s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.294s] -- Added test 'xmllint' to check XML markup files
+[2.297s] -- Configuring done (1.1s)
+[2.309s] -- Generating done (0.0s)
+[2.310s] -- Build files have been written to: /home/iwatakazuma/dobot_ws/build/dobot_driver
+[2.343s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_driver -DCMAKE_INSTALL_PREFIX=/home/iwatakazuma/dobot_ws/install/dobot_driver
+[2.344s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+[2.389s] Built target ament_cmake_python_copy_dobot_driver
+[3.024s] running egg_info
+[3.026s] creating dobot_driver.egg-info
+[3.050s] writing dobot_driver.egg-info/PKG-INFO
+[3.050s] writing dependency_links to dobot_driver.egg-info/dependency_links.txt
+[3.050s] writing top-level names to dobot_driver.egg-info/top_level.txt
+[3.051s] writing manifest file 'dobot_driver.egg-info/SOURCES.txt'
+[3.103s] reading manifest file 'dobot_driver.egg-info/SOURCES.txt'
+[3.104s] writing manifest file 'dobot_driver.egg-info/SOURCES.txt'
+[3.181s] Built target ament_cmake_python_build_dobot_driver_egg
+[3.190s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/iwatakazuma/dobot_ws/build/dobot_driver -- -j12 -l12
+[3.192s] Invoking command in '/home/iwatakazuma/dobot_ws/build/dobot_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver
+[3.198s] -- Install configuration: ""
+[3.199s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/pythonpath.sh
+[3.199s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/pythonpath.dsv
+[3.199s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver-1.0.0-py3.10.egg-info
+[3.199s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver-1.0.0-py3.10.egg-info/top_level.txt
+[3.199s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver-1.0.0-py3.10.egg-info/dependency_links.txt
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver-1.0.0-py3.10.egg-info/SOURCES.txt
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver-1.0.0-py3.10.egg-info/PKG-INFO
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/__init__.py
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/parsers.py
+[3.200s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/interface.py
+[3.201s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/message.py
+[3.201s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/dobot_handle.py
+[3.272s] Listing '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver'...
+[3.272s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/__init__.py'...
+[3.273s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/dobot_handle.py'...
+[3.273s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/interface.py'...
+[3.273s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/message.py'...
+[3.273s] Compiling '/home/iwatakazuma/dobot_ws/install/dobot_driver/local/lib/python3.10/dist-packages/dobot_driver/parsers.py'...
+[3.284s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/ament_index/resource_index/package_run_dependencies/dobot_driver
+[3.284s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/ament_index/resource_index/parent_prefix_path/dobot_driver
+[3.284s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/ament_prefix_path.sh
+[3.284s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/ament_prefix_path.dsv
+[3.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/path.sh
+[3.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/environment/path.dsv
+[3.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/local_setup.bash
+[3.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/local_setup.sh
+[3.285s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/local_setup.zsh
+[3.286s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/local_setup.dsv
+[3.286s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.dsv
+[3.286s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/ament_index/resource_index/packages/dobot_driver
+[3.286s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/cmake/dobot_driverConfig.cmake
+[3.286s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/cmake/dobot_driverConfig-version.cmake
+[3.287s] -- Installing: /home/iwatakazuma/dobot_ws/install/dobot_driver/share/dobot_driver/package.xml
+[3.290s] Invoked command in '/home/iwatakazuma/dobot_ws/build/dobot_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/iwatakazuma/dobot_ws/build/dobot_driver

@@ -1,0 +1,23 @@
+[2.408s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data
+[3.111s] running egg_info
+[3.139s] writing ../../../build/dobot_motion/dobot_motion.egg-info/PKG-INFO
+[3.140s] writing dependency_links to ../../../build/dobot_motion/dobot_motion.egg-info/dependency_links.txt
+[3.140s] writing entry points to ../../../build/dobot_motion/dobot_motion.egg-info/entry_points.txt
+[3.140s] writing requirements to ../../../build/dobot_motion/dobot_motion.egg-info/requires.txt
+[3.140s] writing top-level names to ../../../build/dobot_motion/dobot_motion.egg-info/top_level.txt
+[3.196s] reading manifest file '../../../build/dobot_motion/dobot_motion.egg-info/SOURCES.txt'
+[3.198s] writing manifest file '../../../build/dobot_motion/dobot_motion.egg-info/SOURCES.txt'
+[3.199s] running build
+[3.199s] running build_py
+[3.200s] running install
+[3.213s] running install_lib
+[3.246s] running install_data
+[3.246s] copying launch/dobot_PTP.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_motion/share/dobot_motion
+[3.246s] running install_egg_info
+[3.277s] removing '/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion-1.0.0-py3.10.egg-info' (and everything under it)
+[3.277s] Copying ../../../build/dobot_motion/dobot_motion.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages/dobot_motion-1.0.0-py3.10.egg-info
+[3.279s] running install_scripts
+[3.373s] Installing PTP_server script to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/dobot_motion
+[3.373s] Installing sliding_rail_server script to /home/iwatakazuma/dobot_ws/install/dobot_motion/lib/dobot_motion
+[3.373s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_motion/install.log'
+[3.434s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_motion' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_motion/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_motion build --build-base /home/iwatakazuma/dobot_ws/build/dobot_motion/build install --record /home/iwatakazuma/dobot_ws/build/dobot_motion/install.log --single-version-externally-managed install_data

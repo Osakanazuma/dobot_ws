@@ -1,0 +1,44 @@
+[4.872s] Invoking command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_diagnostics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/install.log --single-version-externally-managed install_data
+[5.630s] running egg_info
+[5.632s] creating ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info
+[5.686s] writing ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/PKG-INFO
+[5.686s] writing dependency_links to ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/dependency_links.txt
+[5.687s] writing entry points to ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/entry_points.txt
+[5.687s] writing requirements to ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/requires.txt
+[5.687s] writing top-level names to ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/top_level.txt
+[5.687s] writing manifest file '../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/SOURCES.txt'
+[5.749s] reading manifest file '../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/SOURCES.txt'
+[5.750s] writing manifest file '../../../build/dobot_diagnostics/dobot_diagnostics.egg-info/SOURCES.txt'
+[5.750s] running build
+[5.750s] running build_py
+[5.751s] creating /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build
+[5.751s] creating /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib
+[5.751s] creating /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics
+[5.751s] copying dobot_diagnostics/__init__.py -> /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics
+[5.751s] copying dobot_diagnostics/alarms_parser.py -> /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics
+[5.751s] copying dobot_diagnostics/diagnostics_utils.py -> /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics
+[5.752s] running install
+[5.761s] running install_lib
+[5.791s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics
+[5.791s] copying /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics/__init__.py -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics
+[5.791s] copying /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics/alarms_parser.py -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics
+[5.791s] copying /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build/lib/dobot_diagnostics/diagnostics_utils.py -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics
+[5.792s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics/__init__.py to __init__.cpython-310.pyc
+[5.792s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics/alarms_parser.py to alarms_parser.cpython-310.pyc
+[5.794s] byte-compiling /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics/diagnostics_utils.py to diagnostics_utils.cpython-310.pyc
+[5.796s] running install_data
+[5.796s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/ament_index
+[5.796s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/ament_index/resource_index
+[5.797s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/ament_index/resource_index/packages
+[5.797s] copying resource/dobot_diagnostics -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/ament_index/resource_index/packages
+[5.797s] copying package.xml -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics
+[5.797s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/launch
+[5.797s] copying launch/alarms_analyzer.launch.py -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/launch
+[5.797s] creating /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/config
+[5.797s] copying config/analyzer_params.yaml -> /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/share/dobot_diagnostics/config
+[5.798s] running install_egg_info
+[5.829s] Copying ../../../build/dobot_diagnostics/dobot_diagnostics.egg-info to /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages/dobot_diagnostics-1.0.0-py3.10.egg-info
+[5.831s] running install_scripts
+[5.968s] Installing alarms_parser script to /home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/dobot_diagnostics
+[5.969s] writing list of installed files to '/home/iwatakazuma/dobot_ws/build/dobot_diagnostics/install.log'
+[6.085s] Invoked command in '/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_diagnostics' returned '0': AMENT_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/iwatakazuma/dobot_ws/install/dobot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/iwatakazuma/dobot_ws/build/dobot_diagnostics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/iwatakazuma/dobot_ws/install/dobot_diagnostics/lib/python3.10/site-packages:/home/iwatakazuma/dobot_ws/install/dobot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/dobot_diagnostics build --build-base /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/build install --record /home/iwatakazuma/dobot_ws/build/dobot_diagnostics/install.log --single-version-externally-managed install_data

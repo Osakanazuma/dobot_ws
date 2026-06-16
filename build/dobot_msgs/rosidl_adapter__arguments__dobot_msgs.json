@@ -1,0 +1,13 @@
+{
+  "package_name": "dobot_msgs",
+  "non_idl_tuples": [
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:action/PointToPoint.action",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:action/SlidingRail.action",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:msg/DobotAlarmCodes.msg",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:msg/GripperStatus.msg",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:srv/EvaluatePTPTrajectory.srv",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:srv/ExecuteHomingProcedure.srv",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:srv/GripperControl.srv",
+    "/home/iwatakazuma/dobot_ws/src/magician_ros2/dobot_msgs:srv/SuctionCupControl.srv"
+  ]
+}
