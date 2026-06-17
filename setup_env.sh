@@ -31,14 +31,11 @@ sudo apt update -qq
 sudo apt install -y librealsense2-dkms librealsense2-utils librealsense2-dev
 
 # ----------------------------------------
-step 3 "ワークスペース作成・magician_ros2 取得"
+step 3 "依存パッケージの解決"
 # ----------------------------------------
-mkdir -p ~/dobot_ws/src
-cd ~/dobot_ws/src
-if [ ! -d magician_ros2 ]; then
-  git clone https://github.com/jkaniuka/magician_ros2.git
-else
-  warn "magician_ros2 はすでに存在します。スキップ"
+if [ ! -d ~/dobot_ws/src ]; then
+  echo -e "${RED}エラー: ~/dobot_ws が見つかりません。先に git clone を実行してください。${NC}"
+  exit 1
 fi
 cd ~/dobot_ws
 rosdep install --from-paths src --ignore-src -r -y
